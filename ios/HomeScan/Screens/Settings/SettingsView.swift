@@ -19,13 +19,13 @@ struct SettingsView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: HSSpace.xxl) {
                 group("Your contact card", footer: "Shown in the tours you share, with buttons to call or message you on WhatsApp.") {
-                    textRow("Name", text: $settings.contactName, prompt: "Ana Ribeiro", content: .name)
+                    textRow("person", "Name", text: $settings.contactName, example: "Ana Ribeiro", content: .name)
                     divider
-                    textRow("Agency", text: $settings.contactAgency, prompt: "Imobiliária Exemplo", content: .organizationName)
+                    textRow("building.2", "Agency", text: $settings.contactAgency, example: "Imobiliária Exemplo", content: .organizationName)
                     divider
-                    textRow("Phone", text: $settings.contactPhone, prompt: "+351 912 345 678", content: .telephoneNumber, keyboard: .phonePad)
+                    textRow("phone", "Phone", text: $settings.contactPhone, example: "+351 912 345 678", content: .telephoneNumber, keyboard: .phonePad)
                     divider
-                    textRow("WhatsApp (if different)", text: $settings.contactWhatsApp, prompt: "+351 912 345 678", content: .telephoneNumber, keyboard: .phonePad)
+                    textRow("message", "WhatsApp (if different)", text: $settings.contactWhatsApp, example: "+351 912 345 678", content: .telephoneNumber, keyboard: .phonePad)
                     divider
                     PhotosPicker(selection: $logoItem, matching: .images) {
                         SettingsRow(systemImage: "photo", title: "Logo") {
@@ -66,6 +66,7 @@ struct SettingsView: View {
                     divider
                     Button { clearExports() } label: {
                         SettingsRow(systemImage: "trash", title: cleared ? "Old exports removed" : "Remove old exports") { EmptyView() }
+                            .foregroundStyle(.hsDanger)
                     }
                     .buttonStyle(.plain)
                     .disabled(cleared)
@@ -136,12 +137,14 @@ struct SettingsView: View {
         }
     }
 
-    private func textRow(_ label: LocalizedStringKey, text: Binding<String>, prompt: String, content: UITextContentType,
+    private func textRow(_ symbol: String, _ label: LocalizedStringKey, text: Binding<String>, example: String, content: UITextContentType,
                          keyboard: UIKeyboardType = .default) -> some View {
-        HStack {
+        HStack(spacing: HSSpace.m) {
+            Image(systemName: symbol).frame(width: 28, height: 28).foregroundStyle(.hsTextSecondary)
+                .background(Color.hsBgElevated, in: .rect(cornerRadius: 8))
             Text(label).hsPrimaryText()
             Spacer(minLength: HSSpace.l)
-            TextField(label, text: text, prompt: Text(verbatim: prompt).foregroundStyle(.hsTextTertiary))
+            TextField(label, text: text, prompt: Text(verbatim: example).foregroundStyle(.hsTextTertiary))
                 .multilineTextAlignment(.trailing)
                 .textContentType(content)
                 .keyboardType(keyboard)

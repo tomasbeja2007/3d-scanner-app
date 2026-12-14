@@ -4,7 +4,7 @@ import HomeScanCore
 /// Draws Core's FloorPlanLayout (same primitives as the SVG and DXF writers) with Core Graphics:
 /// A4 PDF (one page per piso) and PNG at 200 dpi.
 enum FloorPlanRenderer {
-    static let pointsPerMM = 72.0 / 25.4
+    nonisolated static let pointsPerMM = 72.0 / 25.4
 
     nonisolated static func pdf(_ layouts: [FloorPlanLayout], title: String) -> Data {
         let first = layouts.first
@@ -130,5 +130,5 @@ enum FloorPlanRenderer {
 }
 
 extension UIColor {
-    convenience init(rgb c: RGBColor) { self.init(red: c.r, green: c.g, blue: c.b, alpha: 1) }
+    nonisolated convenience init(rgb c: RGBColor) { self.init(red: c.r, green: c.g, blue: c.b, alpha: 1) }
 }

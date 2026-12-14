@@ -105,6 +105,8 @@ struct ProjectCard: View {
         if project.roomCount == 0 { return String(localized: "No rooms yet") }
         let area = Fmt.area(project.areaInterior)
         let rooms = String(localized: "\(project.roomCount) rooms")
+        // Skip the tipologia when the title already starts with it ("T2 Almada").
+        if project.title.hasPrefix(project.tipologia + " ") { return "≈ \(area) · \(rooms)" }
         return "\(project.tipologia) · ≈ \(area) · \(rooms)"
     }
 

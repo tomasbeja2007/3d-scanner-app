@@ -10,10 +10,14 @@ struct HSButton: View {
     var systemImage: String?
     var kind: HSButtonKind = .primary
     var isLoading = false
+    /// false: hugs its label (secondary action beside a primary one).
+    var expands = true
     let action: () -> Void
 
-    init(_ title: LocalizedStringKey, systemImage: String? = nil, kind: HSButtonKind = .primary, isLoading: Bool = false, action: @escaping () -> Void) {
-        self.title = title; self.systemImage = systemImage; self.kind = kind; self.isLoading = isLoading; self.action = action
+    init(_ title: LocalizedStringKey, systemImage: String? = nil, kind: HSButtonKind = .primary, isLoading: Bool = false,
+         expands: Bool = true, action: @escaping () -> Void) {
+        self.title = title; self.systemImage = systemImage; self.kind = kind; self.isLoading = isLoading
+        self.expands = expands; self.action = action
     }
 
     var body: some View {
@@ -21,13 +25,15 @@ struct HSButton: View {
             ZStack {
                 HStack(spacing: HSSpace.s) {
                     if let systemImage { Image(systemName: systemImage).imageScale(.medium) }
-                    Text(title)
+                    Text(title).lineLimit(1).minimumScaleFactor(0.8)
                 }
                 .opacity(isLoading ? 0 : 1)
                 if isLoading { ProgressRing(progress: nil, size: 22, lineWidth: 2.5, tint: kind == .primary ? .hsOnAccent : .hsAccent) }
             }
             .font(.headline)
-            .frame(maxWidth: .infinity, minHeight: kind == .ghost ? 44 : 52)
+            .padding(.horizontal, expands ? 0 : HSSpace.xl)
+            .frame(maxWidth: expands ? .infinity : nil, minHeight: kind == .ghost ? 44 : 52)
+            .fixedSize(horizontal: !expands, vertical: false)
         }
         .buttonStyle(HSButtonStyle(kind: kind))
         .disabled(isLoading)
@@ -106,7 +112,7 @@ struct SectionHeader: View {
 
     var body: some View {
         HStack(alignment: .firstTextBaseline) {
-            Text(title).font(.footnote.weight(.semibold)).textCase(.uppercase).tracking(0.8).hsTertiaryText()
+            Text(title).font(.footnote.weight(.semibold)).hsSecondaryText()
             Spacer()
             if let trailing { Text(trailing).font(.footnote).hsTertiaryText() }
         }
@@ -191,10 +197,16 @@ struct MaterialSwatchChip: View {
 struct MetricTile: View {
     let value: String
     let label: LocalizedStringKey
+    /// Shows a light "≈" before the value (approximate measurements).
+    var approximate = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
-            Text(value).font(.hsMetric).hsPrimaryText().lineLimit(1).minimumScaleFactor(0.7)
+            HStack(alignment: .firstTextBaseline, spacing: 4) {
+                if approximate { Text(verbatim: "≈").font(.title3).hsSecondaryText() }
+                Text(value).font(.hsMetric).hsPrimaryText()
+            }
+            .lineLimit(1).minimumScaleFactor(0.7)
             Text(label).font(.caption).hsTertiaryText()
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -220,7 +232,10 @@ struct ProgressRing: View {
                 .rotationEffect(.degrees(-90 + (progress == nil && spin ? 360 : 0)))
                 .animation(progress == nil ? .linear(duration: 0.9).repeatForever(autoreverses: false) : .smooth(duration: 0.3), value: spin)
                 .animation(.smooth(duration: 0.3), value: progress)
-            if let label { Text(label).font(.system(.footnote, design: .monospaced).weight(.medium)).hsPrimaryText() }
+            if let label {
+                Text(label).font(.system(size: size < 64 ? 11 : 13, weight: .semibold).monospacedDigit()).hsPrimaryText()
+                    .lineLimit(1).minimumScaleFactor(0.7).padding(.horizontal, lineWidth + 2)
+            }
         }
         .frame(width: size, height: size)
         .onAppear { spin = true }

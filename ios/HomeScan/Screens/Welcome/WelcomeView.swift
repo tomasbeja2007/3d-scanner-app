@@ -13,8 +13,8 @@ struct WelcomeView: View {
         VStack(spacing: 0) {
             Image("ArtWelcome")
                 .resizable().scaledToFit()
-                .frame(maxHeight: 300)
-                .padding(.top, HSSpace.x3)
+                .frame(maxHeight: 220)
+                .padding(.top, HSSpace.l)
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: HSSpace.xl) {
                 Text("Scan a home in minutes")
@@ -22,7 +22,7 @@ struct WelcomeView: View {
                     .fixedSize(horizontal: false, vertical: true)
                 VStack(alignment: .leading, spacing: HSSpace.l) {
                     point("cube.transparent", "Walk each room with your iPhone. Walls, doors and windows appear as you go.")
-                    point("pano", "Add 360° photos where buyers should stand.")
+                    point("pano", "Add 360° photos from the spots buyers will see the home from.")
                     point("square.and.arrow.up", "Share a floor plan with m², a 3D model and a tour that opens offline.")
                 }
                 Text("Everything stays on this iPhone. No account needed.")
@@ -43,7 +43,7 @@ struct WelcomeView: View {
 
     private func point(_ symbol: String, _ text: LocalizedStringKey) -> some View {
         HStack(alignment: .top, spacing: HSSpace.m) {
-            Image(systemName: symbol).font(.body.weight(.semibold)).foregroundStyle(.hsAccent).frame(width: 24)
+            Image(systemName: symbol).font(.body.weight(.semibold)).foregroundStyle(.hsTextSecondary).frame(width: 24)
             Text(text).font(.body).hsSecondaryText().fixedSize(horizontal: false, vertical: true)
         }
     }

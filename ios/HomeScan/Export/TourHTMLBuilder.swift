@@ -4,7 +4,7 @@ import HomeScanCore
 /// The offline tour: the bundled viewer template + TourData with panoramas as 2048×1024 q0.8 data URLs.
 /// One self-contained HTML file, typically 8–15 MB with a few panoramas.
 enum TourHTMLBuilder {
-    static let exportPanoWidth = 2048
+    nonisolated static let exportPanoWidth = 2048
 
     nonisolated static func template() throws -> String {
         guard let url = Bundle.main.url(forResource: "viewer", withExtension: "html") else { throw CocoaError(.fileNoSuchFile) }

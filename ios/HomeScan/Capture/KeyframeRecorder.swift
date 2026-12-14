@@ -1,4 +1,5 @@
 import Foundation
+import Observation
 import CoreGraphics
 import ImageIO
 import UniformTypeIdentifiers

@@ -1,6 +1,7 @@
 import SwiftUI
 import QuickLook
 import HomeScanCore
+import os
 
 /// Pick formats, language and what to show; export with per-row progress; then share, save or preview.
 struct ExportSheet: View {
@@ -20,6 +21,7 @@ struct ExportSheet: View {
     @State private var showShare = false
     @State private var showSave = false
     @State private var quickLook: URL?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var files: ProjectFiles { store.files(project.id) }
     private var hasSpots: Bool { !geometry.allSpots.isEmpty }
@@ -32,6 +34,7 @@ struct ExportSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: HSSpace.xxl) {
+                    if let r = service.result { doneHeader(r) }
                     options
                     formatGroup("Most used", primary)
                     DisclosureGroup(isExpanded: $showMore) {
@@ -57,6 +60,7 @@ struct ExportSheet: View {
         .presentationCornerRadius(HSRadius.sheet)
         .interactiveDismissDisabled(service.isRunning)
         .sensoryFeedback(.exportComplete, trigger: service.result != nil)
+        .hsCelebrate(service.result != nil, reduceMotion: reduceMotion)
         .sheet(isPresented: $showShare) { if let r = service.result { ShareSheet(items: r.shareItems).ignoresSafeArea() } }
         .sheet(isPresented: $showSave) { if let r = service.result { SaveToFilesPicker(urls: r.shareItems).ignoresSafeArea() } }
         .quickLookPreview($quickLook)
@@ -120,13 +124,9 @@ struct ExportSheet: View {
 
     @ViewBuilder private var footer: some View {
         VStack(spacing: HSSpace.s) {
-            if let r = service.result {
-                Text(r.zipped ? "\(r.fileCount) files in one zip" : "\(r.fileCount) files ready")
-                    .font(.footnote).hsSecondaryText()
-                HStack(spacing: HSSpace.m) {
-                    HSButton("Save to Files", systemImage: "folder", kind: .secondary) { showSave = true }
-                    HSButton("Share", systemImage: "square.and.arrow.up") { showShare = true }
-                }
+            if service.result != nil {
+                HSButton("Share", systemImage: "square.and.arrow.up") { showShare = true }
+                HSButton("Save to Files", kind: .ghost) { showSave = true }
             } else {
                 if !selected.isEmpty {
                     Text("\(plannedCount) files · about \(Fmt.bytes(totalBytes))\(ExportPlanner.shouldZip(fileCount: plannedCount) ? String(localized: " · shared as one zip") : "")")
@@ -140,6 +140,18 @@ struct ExportSheet: View {
         .padding(.top, HSSpace.m)
         .padding(.bottom, HSSpace.s)
         .background(Color.hsBgRaised)
+    }
+
+    private func doneHeader(_ r: ExportResult) -> some View {
+        HStack(spacing: HSSpace.l) {
+            Image(systemName: "checkmark.circle.fill").font(.system(size: 44)).foregroundStyle(.hsAccent)
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Exported. \(r.fileCount) files ready to share.").font(.hsTitle2).hsPrimaryText()
+                    .fixedSize(horizontal: false, vertical: true)
+                if r.zipped { Text("Shared as one zip").font(.footnote).hsSecondaryText() }
+            }
+        }
+        .transition(.scale(scale: 0.9).combined(with: .opacity))
     }
 
     // MARK: Actions
@@ -227,14 +239,21 @@ struct ExportRow: View {
         case .done(let bytes):
             HStack(spacing: 6) {
                 Text(Fmt.bytes(bytes)).font(.caption.monospacedDigit()).hsTertiaryText()
-                Image(systemName: "checkmark.circle.fill").foregroundStyle(.hsAccent)
+                Image(systemName: "checkmark.circle.fill").foregroundStyle(.hsTextSecondary)
             }
         case .failed: Image(systemName: "exclamationmark.circle.fill").foregroundStyle(.hsDanger)
         case .idle:
             HStack(spacing: HSSpace.s) {
                 if let estimate, unavailable == nil { Text("≈ \(Fmt.bytes(Int64(estimate)))").font(.caption.monospacedDigit()).hsTertiaryText() }
-                Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
-                    .font(.title3).foregroundStyle(isSelected ? Color.hsAccent : Color.hsLineStrong)
+                // Neutral checks: the accent belongs to the Export button on this screen.
+                ZStack {
+                    Circle().strokeBorder(Color.hsLineStrong, lineWidth: 1.5).opacity(isSelected ? 0 : 1)
+                    if isSelected {
+                        Circle().fill(Color.hsTextPrimary)
+                        Image(systemName: "checkmark").font(.system(size: 12, weight: .bold)).foregroundStyle(.hsBgBase)
+                    }
+                }
+                .frame(width: 24, height: 24)
             }
         }
     }
@@ -260,7 +279,7 @@ extension ExportFormat {
 
     var subtitle: LocalizedStringResource {
         switch self {
-        case .tour: "One HTML file. Opens in any browser, also offline."
+        case .tour: "Opens offline in any browser"
         case .planPDF: "A4 at 1:100 with m², one page per floor"
         case .planPNG: "For WhatsApp and listing sites"
         case .usdz: "Opens on iPhone, iPad and Mac"

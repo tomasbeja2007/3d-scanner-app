@@ -1,5 +1,7 @@
 import Foundation
+import Observation
 import HomeScanCore
+import os
 
 struct ExportOptions: Sendable, Equatable {
     var formats: Set<ExportFormat>

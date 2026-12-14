@@ -51,8 +51,10 @@ struct ProjectView: View {
         } message: { _ in Text("Its 360° photos are removed too. You can scan it again with Continue scanning.") }
         .confirmationDialog("Delete this home?", isPresented: $confirmDelete, titleVisibility: .visible) {
             Button("Delete", role: .destructive) {
+                // Pop first; delete once the view is gone so nothing reads a deleted model mid-animation.
                 router.path.removeAll()
-                store.delete(project, in: context)
+                let (p, s, c) = (project, store, context)
+                Task { try? await Task.sleep(for: .milliseconds(600)); s.delete(p, in: c) }
             }
         } message: { Text("Scans, 360° photos and exports on this iPhone are removed. Files you already shared are not affected.") }
     }
@@ -104,7 +106,7 @@ struct ProjectView: View {
             Grid(alignment: .leading, horizontalSpacing: HSSpace.l, verticalSpacing: HSSpace.l) {
                 GridRow {
                     MetricTile(value: summary.tipologia, label: "Type")
-                    MetricTile(value: "≈ \(Fmt.area(summary.interior))", label: "Usable area")
+                    MetricTile(value: Fmt.area(summary.interior), label: "Usable area", approximate: true)
                 }
                 GridRow {
                     MetricTile(value: Fmt.count(summary.interiorRoomCount), label: "Rooms")
@@ -112,7 +114,7 @@ struct ProjectView: View {
                 }
                 if summary.exterior > 0 {
                     GridRow {
-                        MetricTile(value: "≈ \(Fmt.area(summary.exterior))", label: "Outdoor area")
+                        MetricTile(value: Fmt.area(summary.exterior), label: "Outdoor area", approximate: true)
                         Color.clear.gridCellUnsizedAxes([.horizontal, .vertical])
                     }
                 }
@@ -121,7 +123,7 @@ struct ProjectView: View {
                 Divider().overlay(Color.hsLineHairline).padding(.vertical, HSSpace.m)
                 VStack(alignment: .leading, spacing: 2) {
                     if !project.address.isEmpty { Text(project.address).font(.subheadline).hsSecondaryText() }
-                    if !project.reference.isEmpty { Text(project.reference).font(.footnote.monospaced()).hsTertiaryText() }
+                    if !project.reference.isEmpty { Text(project.reference).font(.footnote.monospacedDigit()).hsTertiaryText() }
                 }
             }
         }
@@ -151,6 +153,8 @@ struct ProjectView: View {
     }
 
     private struct Issue { var symbol: String; var title: LocalizedStringResource; var detail: LocalizedStringResource }
+
+    private var exportIsPrimary: Bool { !geometry.rooms.isEmpty && issueList.isEmpty }
 
     private var issueList: [Issue] {
         var out: [Issue] = []
@@ -205,7 +209,7 @@ struct ProjectView: View {
             }
             Spacer()
             if !room.spots.isEmpty {
-                Image(systemName: "pano").font(.footnote).foregroundStyle(.hsAccent).accessibilityLabel(Text("Has a 360° photo"))
+                Image(systemName: "pano").font(.footnote).foregroundStyle(.hsTextTertiary).accessibilityLabel(Text("Has a 360° photo"))
             }
             Text("≈ \(Fmt.area(room.area))").font(.subheadline.monospacedDigit()).hsSecondaryText()
         }
@@ -219,10 +223,15 @@ struct ProjectView: View {
 
     private var actions: some View {
         HStack(spacing: HSSpace.m) {
-            HSButton("Export", systemImage: "square.and.arrow.up", kind: .secondary) { showExport = true }
-                .disabled(geometry.rooms.isEmpty)
-                .frame(maxWidth: 150)
-            HSButton("Continue scanning", systemImage: "viewfinder") { router.capture(project) }
+            // When nothing is left to check, exporting is the next step; otherwise scanning is.
+            if exportIsPrimary {
+                HSButton("Continue scanning", kind: .secondary, expands: false) { router.capture(project) }
+                HSButton("Export") { showExport = true }
+            } else {
+                HSButton("Export", kind: .secondary, expands: false) { showExport = true }
+                    .disabled(geometry.rooms.isEmpty)
+                HSButton("Continue scanning") { router.capture(project) }
+            }
                 .disabled(!AppEnvironment.supportsRoomPlan)
         }
         .padding(.horizontal, HSSpace.margin)

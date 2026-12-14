@@ -39,4 +39,37 @@ One line each: the call, and why.
 - Panorama sphere samples by direction in the fragment shader (equirect formula from COORDINATES.md) with NoColorSpace textures: exact colours, no seam from sphere UVs; the calibration e2e test checks all six axes.
 - Gyro uses the standard alpha/beta/gamma → quaternion mapping; yaw is relative to where motion was switched on (no compass). Listed in KNOWN_RISKS.
 - The bundle never contains the marker literally (`/^__HOMESCAN_[A-Z]+_[A-Z]+__$/` test) so Core's first-occurrence `inject` always hits the `<script id="tour-data">`; postbuild fails if the marker count ≠ 1.
-- Export panoramas are box-downsampled to 2048×1024 and re-encoded at q80 by the postbuild for the demo tour; on device the same step happens in Swift (PanoJPEGWriter).
+- Export panoramas are box-downsampled to 2048×1024 and re-encoded at q80 by the postbuild for the demo tour; on device the same step happens in Swift (`JPEG.resizedPano`, ImageIO thumbnailing).
+
+## iOS app (M5–M8)
+- Capture overlays are stacked over **one** `CaptureHostView` that hosts the backend's single `RoomCaptureView` for the whole visit; every stage (scan, review, between rooms, 360°, relocalise) is a SwiftUI overlay, so the view and its ARSession are never recreated.
+- Between rooms there is a hub sheet (next room · 360° here · finish) instead of auto-starting the next room: agents usually want a 360° in the room they just finished, and walking between rooms needs a pause.
+- Live tracking/coaching is shown one line at a time (tracking problems win over RoomPlan instructions), rate-limited to 1.5 s by `ScanSession`.
+- 360° preview is an MTKView drawing `ARSession.currentFrame.capturedImage` (no second ARView); target dots are projected with the portrait screen basis (camera +Y right, −X up) and the aspect-fill scale of the landscape sensor.
+- Room review reuses the offline viewer in single-room mode for its 3D preview (a temporary viewer page) rather than a second SceneKit renderer: one renderer to maintain, identical look to the tour.
+- The in-app viewer page is written next to the project's files (`viewer.html`, panoramas by relative path, full 4096 px); exported tours embed 2048 px data URLs instead. `loadFileURL(allowingReadAccessTo:)` is limited to the project folder.
+- Dollhouse cover for project cards is captured from the viewer (`captureCover`) after the first load whenever geometry is newer than the cover.
+- Exports run one format at a time off the main actor (`ExportJob`, `@concurrent`), with per-row states; failures are per format and never abort the others.
+- Zip via `NSFileCoordinator(.forUploading)` on a folder (system archiver, zero dependencies).
+- USDZ export copies RoomPlan's merged `structure.usdz`; only when there is none (merge never ran or failed) it converts our Core OBJ through ModelIO. Quick Look previews the same file.
+- Plan PDF/PNG are drawn with Core Graphics from Core's `FloorPlanLayout` (the same primitives as SVG/DXF), so all plan formats agree; PNG at 200 dpi (2339 × 1654 for A4 landscape).
+- Export folder per run: `exports/<timestamp>/<slug>/…` (+ `<slug>.zip` when > 3 files, + `tour/` package). Settings › Storage can remove old exports; scans are never removed there.
+- WhatsApp number for wa.me is derived from the phone when no separate WhatsApp number is set; bare 9-digit Portuguese numbers get 351.
+- String catalog source of truth is `ios/Localization/Localizable.pt-PT.json` (English keys = Swift literals); `tools/gen-xcstrings.mjs` writes the `.xcstrings`; `check-translations.mjs` extracts keys from Swift the way Xcode keys them (`%lld` for integer interpolations, `%@` otherwise) and fails on missing/unused/Brazilian/exclamation/Title Case.
+- pt-PT "Scan again" is "Repetir": "Digitalizar de novo" overflowed the review buttons at 393 pt (found in prototype critique).
+- Secondary buttons beside a primary hug their label (`HSButton(expands: false)`) and labels never wrap (`lineLimit(1)`, `minimumScaleFactor(0.8)`): pt-PT labels are ~30 % longer.
+- Test target imports HomeScanCore with `link: false`: the code is already in the host app; linking it twice gives duplicate class warnings and broken casts.
+- Prototype screens (design/prototype) use Inter as the SF Pro stand-in (no SF Pro on Linux) and real viewer renders/panorama crops as camera backdrops, all built by `tools/shoot-prototypes.mjs`.
+
+## Design critique responses (round 3) and blind-build review
+- Export is the primary button on the Project view only when there are no open issues; with issues, "Continue scanning" stays primary (the critic wanted Export always; an agent with a missing room should fix that first).
+- Section headers are sentence case, footnote semibold, secondary colour (critic: all-caps headers read as system Settings).
+- Export rows use neutral check circles; only toggles and the primary button carry the accent (one accent per screen).
+- "Hall" kept for the entrance in pt-PT: it is what Portuguese listings use ("hall de entrada"), more than "vestíbulo" or "entrada".
+- "Repetir" kept for "Scan again" in pt-PT despite the critic: the longer phrasings overflow beside "Guardar divisão" at 393 pt.
+- "Cartão de contacto na visita" allowed to wrap to two lines in Settings rather than shortening it to something vaguer.
+- Viewer small-phone polish (critique item 18) deferred: it is the buyer-facing tour, already covered by e2e tests at 390 px; the open items are cosmetic (footer safe-area margin, 360° header scrim, label clipping at the edges).
+- `DemoProject/` is a folder reference in project.yml (`type: folder`): as a group XcodeGen flattened it into the bundle root and `Bundle.main.url(forResource: "DemoProject", …)` returned nil (found by the compiler review).
+- Deleting a home pops the Project view first and deletes 600 ms later, so SwiftData never serves a deleted model to a view that is still animating out.
+- New scan opens the capture cover from the sheet's `onDismiss` (two presentations in one pass drop the second).
+- The network check in check-consistency.sh looks only at resources that load by themselves (`src=`, `<link href>`, `url()`, `import()`); tapped links such as the WhatsApp button are allowed.

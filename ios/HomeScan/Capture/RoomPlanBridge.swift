@@ -3,6 +3,7 @@
 // Simulator and `-HomeScanMockHardware`.
 import UIKit
 import ARKit
+import os
 import RoomPlan
 import AVFoundation
 import HomeScanCore
@@ -34,7 +35,7 @@ protocol RoomCaptureBackend: AnyObject {
 }
 
 /// Unchecked box for SDK values that are not marked Sendable but are immutable value snapshots.
-struct UncheckedBox<T>: @unchecked Sendable { let value: T }
+nonisolated struct UncheckedBox<T>: @unchecked Sendable { let value: T }
 
 // MARK: - Live (RoomPlan)
 
@@ -116,7 +117,7 @@ final class LiveRoomBackend: NSObject, RoomCaptureBackend {
 
     func currentWorldMap() async -> Data? {
         await withCheckedContinuation { cont in
-            session.getCurrentWorldMap { map, _ in
+            session.getCurrentWorldMap { @Sendable map, _ in
                 let data = map.flatMap { try? NSKeyedArchiver.archivedData(withRootObject: $0, requiringSecureCoding: true) }
                 cont.resume(returning: data)
             }

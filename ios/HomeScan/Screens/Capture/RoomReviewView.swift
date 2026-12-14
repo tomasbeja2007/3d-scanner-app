@@ -126,12 +126,11 @@ struct RoomReviewView: View {
 
     private var actions: some View {
         HStack(spacing: HSSpace.m) {
-            HSButton("Scan again", kind: .secondary) {
+            HSButton("Scan again", kind: .secondary, expands: false) {
                 session.discardPendingRoom()
                 session.startRoom()
             }
-            .frame(maxWidth: 140)
-            HSButton("Keep room", systemImage: "checkmark") { Task { await session.keep(room) } }
+            HSButton("Keep room") { Task { await session.keep(room) } }
         }
         .padding(.horizontal, HSSpace.margin)
         .padding(.top, HSSpace.m)

@@ -45,7 +45,7 @@ final class SpotCaptureEngine {
     }
 
     var progress: Double { targets.isEmpty ? 0 : Double(captured.count) / Double(targets.count) }
-    var progressLabel: String { "\(captured.count.formatted()) / \(targets.count.formatted())" }
+    var progressLabel: String { "\(captured.count.formatted())/\(targets.count.formatted())" }
     /// The equator ring alone gives a usable panorama; finishing early is allowed after it.
     var canFinishEarly: Bool { targets.filter { $0.ring == .equator }.allSatisfy { captured.contains($0.id) } }
     var nextTarget: CaptureTarget? {

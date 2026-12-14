@@ -20,7 +20,7 @@ struct RoomScanView: View {
                 HUDCapsule {
                     HStack(spacing: HSSpace.s) {
                         Circle().fill(processing ? Color.hsTextTertiary : Color.hsWarn).frame(width: 8, height: 8)
-                        Text("Room \(roomNumber)").font(.subheadline.weight(.semibold)).hsPrimaryText()
+                        Text(processing ? "Room \(roomNumber)" : "Scanning room \(roomNumber)").font(.subheadline.weight(.semibold)).hsPrimaryText()
                     }
                 }
                 Spacer()
@@ -72,7 +72,7 @@ struct RoomScanView: View {
         HUDCapsule {
             HStack(spacing: HSSpace.l) {
                 count(session.stats.walls, "Walls")
-                count(session.stats.openings, "Doors and windows")
+                count(session.stats.openings, "Openings")
                 count(session.stats.objects, "Objects")
             }
         }

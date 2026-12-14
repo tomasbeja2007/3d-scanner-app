@@ -28,6 +28,8 @@ final class Router {
     /// Project whose capture flow is open.
     var capturing: CaptureTarget?
     var showNewScan = false
+    /// Capture to open once the New scan sheet has finished dismissing (two presentations in one pass drop the second).
+    var captureAfterSheet: CaptureTarget?
 
     struct CaptureTarget: Identifiable, Hashable { let id: UUID }
 
@@ -62,7 +64,9 @@ struct RootView: View {
             }
         }
         .animation(.smooth(duration: HSMotion.smooth), value: settings.hasSeenWelcome)
-        .sheet(isPresented: $router.showNewScan) { NewScanSheet() }
+        .sheet(isPresented: $router.showNewScan, onDismiss: {
+            if let next = router.captureAfterSheet { router.captureAfterSheet = nil; router.capturing = next }
+        }) { NewScanSheet() }
         .fullScreenCover(item: $router.capturing) { target in
             if let p = projects.first(where: { $0.id == target.id }) {
                 CaptureFlowView(project: p)

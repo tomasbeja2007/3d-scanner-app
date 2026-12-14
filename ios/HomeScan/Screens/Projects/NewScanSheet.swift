@@ -25,9 +25,9 @@ struct NewScanSheet: View {
                 VStack(alignment: .leading, spacing: HSSpace.xxl) {
                     VStack(alignment: .leading, spacing: HSSpace.m) {
                         SectionHeader(title: "Home")
-                        field("Name", text: $title, prompt: "T2 Almada", field: .title)
-                        field("Reference (optional)", text: $reference, prompt: "REF-0423", field: .reference)
-                        field("Address (optional)", text: $address, prompt: "Rua Capitão Leitão 12, Almada", field: .address)
+                        field("Name", text: $title, prompt: "e.g. T2 Almada", field: .title)
+                        field("Reference (optional)", text: $reference, prompt: "e.g. REF-0423", field: .reference)
+                        field("Address (optional)", text: $address, prompt: "e.g. Rua Capitão Leitão 12, Almada", field: .address)
                     }
                     VStack(alignment: .leading, spacing: HSSpace.m) {
                         SectionHeader(title: "Floors")
@@ -36,7 +36,7 @@ struct NewScanSheet: View {
                                 SelectChip(title: n.formatted(), isSelected: floors == n) { floors = n }
                             }
                         }
-                        Text("You can scan another floor later.").font(.footnote).hsTertiaryText()
+                        Text("Used to suggest the floor of each room. You can add floors later.").font(.footnote).hsTertiaryText()
                     }
                     tips
                     if !enoughSpace { spaceWarning }
@@ -120,9 +120,9 @@ struct NewScanSheet: View {
         context.insert(p)
         try? store.prepareFolders(p.id)
         try? context.save()
-        dismiss()
         router.open(p)
-        router.capture(p)
+        router.captureAfterSheet = Router.CaptureTarget(id: p.id)
+        dismiss()
     }
 }
 

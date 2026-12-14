@@ -61,86 +61,6 @@
         }
       }
     },
-    "%lld files in one zip": {
-      "localizations": {
-        "en": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld file in one zip"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld files in one zip"
-                }
-              }
-            }
-          }
-        },
-        "pt-PT": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld ficheiro num zip"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld ficheiros num zip"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "%lld files ready": {
-      "localizations": {
-        "en": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld file ready"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld files ready"
-                }
-              }
-            }
-          }
-        },
-        "pt-PT": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld ficheiro pronto"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld ficheiros prontos"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
     "%lld files · about %@%@": {
       "localizations": {
         "en": {
@@ -413,12 +333,12 @@
         }
       }
     },
-    "Add 360° photos where buyers should stand.": {
+    "Add 360° photos from the spots buyers will see the home from.": {
       "localizations": {
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tira fotos 360° onde os compradores devem ficar."
+            "value": "Tira fotos 360° nos pontos de onde os compradores vão ver a casa."
           }
         }
       }
@@ -743,16 +663,6 @@
         }
       }
     },
-    "Doors and windows": {
-      "localizations": {
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Portas e janelas"
-          }
-        }
-      }
-    },
     "English": {
       "localizations": {
         "pt-PT": {
@@ -808,7 +718,47 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Predefinições de exportação"
+            "value": "Ao exportar"
+          }
+        }
+      }
+    },
+    "Exported. %lld files ready to share.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Exported. %lld file ready to share."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Exported. %lld files ready to share."
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Exportado. %lld ficheiro pronto a partilhar."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Exportado. %lld ficheiros prontos a partilhar."
+                }
+              }
+            }
           }
         }
       }
@@ -1083,6 +1033,16 @@
         }
       }
     },
+    "Keep the iPhone in one spot and turn slowly. Exposure is locked so the photo stays even.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantém o iPhone no mesmo sítio e roda devagar. A exposição fica bloqueada para a foto ficar uniforme."
+          }
+        }
+      }
+    },
     "Keep the iPhone up between rooms": {
       "localizations": {
         "pt-PT": {
@@ -1338,7 +1298,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visita offline"
+            "value": "Visita sem internet"
           }
         }
       }
@@ -1349,16 +1309,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exportações antigas apagadas"
-          }
-        }
-      }
-    },
-    "One HTML file. Opens in any browser, also offline.": {
-      "localizations": {
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Um só ficheiro HTML. Abre em qualquer navegador, mesmo sem internet."
           }
         }
       }
@@ -1399,6 +1349,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abrir a casa de demonstração"
+          }
+        }
+      }
+    },
+    "Openings": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vãos"
+          }
+        }
+      }
+    },
+    "Opens offline in any browser": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre em qualquer browser, sem internet"
           }
         }
       }
@@ -1713,16 +1683,6 @@
         }
       }
     },
-    "Rotate the iPhone around itself, not around you. Exposure is locked so the photo stays even.": {
-      "localizations": {
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Roda o iPhone sobre si próprio, não à tua volta. A exposição fica bloqueada para a foto ficar uniforme."
-          }
-        }
-      }
-    },
     "Save": {
       "localizations": {
         "pt-PT": {
@@ -1768,7 +1728,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digitalizar de novo"
+            "value": "Repetir"
           }
         }
       }
@@ -1809,6 +1769,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "A digitalização precisa de um iPhone Pro com LiDAR. Podes abrir na mesma a casa de demonstração."
+          }
+        }
+      }
+    },
+    "Scanning room %lld": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A digitalizar a divisão %lld"
           }
         }
       }
@@ -1859,6 +1829,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Partilha uma planta com m², um modelo 3D e uma visita que abre sem internet."
+          }
+        }
+      }
+    },
+    "Shared as one zip": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilhado num só zip"
           }
         }
       }
@@ -1979,6 +1959,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Volta ao sítio onde começaste"
+          }
+        }
+      }
+    },
+    "Still looking": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda à procura"
           }
         }
       }
@@ -2233,6 +2223,16 @@
         }
       }
     },
+    "Used to suggest the floor of each room. You can add floors later.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serve para sugerir o piso de cada divisão. Podes acrescentar pisos mais tarde."
+          }
+        }
+      }
+    },
     "Vector plan you can edit": {
       "localizations": {
         "pt-PT": {
@@ -2323,22 +2323,42 @@
         }
       }
     },
-    "You can scan another floor later.": {
-      "localizations": {
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Podes digitalizar outro piso mais tarde."
-          }
-        }
-      }
-    },
     "Your contact card": {
       "localizations": {
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "O teu cartão de contacto"
+          }
+        }
+      }
+    },
+    "e.g. REF-0423": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ex.: REF-0423"
+          }
+        }
+      }
+    },
+    "e.g. Rua Capitão Leitão 12, Almada": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ex.: Rua Capitão Leitão 12, Almada"
+          }
+        }
+      }
+    },
+    "e.g. T2 Almada": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ex.: T2 Almada"
           }
         }
       }

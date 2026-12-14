@@ -27,24 +27,23 @@ struct BetweenRoomsView: View {
                 }
                 if let last = rooms.last {
                     HStack(spacing: HSSpace.m) {
-                        RoundedRectangle(cornerRadius: 6).fill(Color(rgb: last.material.color)).frame(width: 28, height: 28)
+                        Circle().fill(Color(rgb: last.material.color)).frame(width: 32, height: 32)
                         VStack(alignment: .leading) {
                             Text(Fmt.roomName(last.name)).font(.headline).hsPrimaryText()
                             Text("≈ \(Fmt.area(last.area))").font(.subheadline).hsSecondaryText()
                         }
                         Spacer()
-                        Image(systemName: "checkmark.circle.fill").foregroundStyle(.hsAccent).font(.title3)
                     }
                     .padding(HSSpace.m)
                     .background(Color.hsBgElevated, in: .rect(cornerRadius: HSRadius.button))
                 }
+                Text("Walk to the next room with the iPhone pointing ahead so it keeps track of where you are.")
+                    .font(.footnote).hsTertiaryText().fixedSize(horizontal: false, vertical: true)
                 VStack(spacing: HSSpace.s) {
                     HSButton("Scan the next room", systemImage: "viewfinder") { session.startRoom() }
                     HSButton("Add a 360° photo here", systemImage: "pano", kind: .secondary) { session.beginSpot() }
                     HSButton("Finish for now", kind: .ghost) { onFinish() }
                 }
-                Text("Walk to the next room with the iPhone pointing ahead so it keeps track of where you are.")
-                    .font(.footnote).hsTertiaryText().fixedSize(horizontal: false, vertical: true)
             }
             .padding(HSSpace.xl)
             .background(Color.hsBgRaised, in: .rect(cornerRadius: HSRadius.sheet))

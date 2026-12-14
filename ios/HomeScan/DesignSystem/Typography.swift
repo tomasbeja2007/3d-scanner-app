@@ -6,7 +6,7 @@ extension Font {
         .custom(weight == .bold ? "SpaceGrotesk-Bold" : "SpaceGrotesk-Medium", size: size, relativeTo: .largeTitle)
     }
     static var hsTitle1: Font { .custom("SpaceGrotesk-Bold", size: HSTypeScale.title1.size, relativeTo: .title) }
-    static var hsTitle2: Font { .custom("SpaceGrotesk-Medium", size: HSTypeScale.title2.size, relativeTo: .title2) }
+    static var hsTitle2: Font { .system(size: HSTypeScale.title2.size, weight: .semibold).leading(.tight) }
     static var hsMetric: Font { .custom("SpaceGrotesk-Medium", size: HSTypeScale.metric.size, relativeTo: .title).monospacedDigit() }
     static var hsHeadline: Font { .system(.headline) }
     static var hsBody: Font { .system(.body) }

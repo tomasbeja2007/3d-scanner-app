@@ -39,13 +39,20 @@ struct SpotCaptureView: View {
         GeometryReader { geo in
             ZStack {
                 if engine.isDemo { Color.hsBgBase } else { FramePreviewView(backend: session.backend) }
+                // Scrims keep the HUD readable over white walls.
+                VStack {
+                    LinearGradient(colors: [.black.opacity(0.5), .clear], startPoint: .top, endPoint: .bottom).frame(height: 140)
+                    Spacer()
+                    LinearGradient(colors: [.clear, .black.opacity(0.6)], startPoint: .top, endPoint: .bottom).frame(height: 160)
+                }
+                .allowsHitTesting(false)
                 targetsLayer(size: geo.size)
                 crosshair.position(x: geo.size.width / 2, y: geo.size.height / 2)
                 VStack(spacing: HSSpace.m) {
                     HStack {
                         CaptureCloseButton { engine.cancel(); session.endSpot() }
                         Spacer()
-                        ProgressRing(progress: engine.progress, size: 52, lineWidth: 3, label: engine.progressLabel)
+                        ProgressRing(progress: engine.progress, size: 60, lineWidth: 3, label: engine.progressLabel)
                             .background(.ultraThinMaterial, in: .circle)
                     }
                     .padding(.horizontal, HSSpace.l)
@@ -56,12 +63,14 @@ struct SpotCaptureView: View {
                                          systemImage: "arrow.turn.up.right")
                     }
                     Spacer()
-                    Text("Rotate the iPhone around itself, not around you. Exposure is locked so the photo stays even.")
-                        .font(.footnote).hsSecondaryText().multilineTextAlignment(.center)
+                    Text("Keep the iPhone in one spot and turn slowly. Exposure is locked so the photo stays even.")
+                        .font(.footnote).foregroundStyle(.white).multilineTextAlignment(.center)
                         .padding(.horizontal, HSSpace.xxl)
                     if engine.canFinishEarly && engine.captured.count < engine.targets.count {
-                        HSButton("Finish now", kind: .secondary) { Task { await engine.finish() } }
-                            .padding(.horizontal, HSSpace.margin)
+                        Button { Task { await engine.finish() } } label: {
+                            HUDCapsule { Text("Finish now").font(.headline).hsPrimaryText() }
+                        }
+                        .buttonStyle(.plain)
                     }
                 }
                 .padding(.top, HSSpace.s)
@@ -115,8 +124,10 @@ struct SpotCaptureView: View {
     private var review: some View {
         VStack(alignment: .leading, spacing: HSSpace.l) {
             Text("Check the 360° photo").font(.hsTitle1).hsPrimaryText()
+            if let room = session.geometry.rooms.last { Text(Fmt.roomName(room.name)).font(.subheadline).hsSecondaryText() }
             if let img = engine.resultImage {
-                Image(decorative: img, scale: 1).resizable().aspectRatio(2, contentMode: .fit)
+                Image(decorative: img, scale: 1).resizable().scaledToFill()
+                    .frame(maxWidth: .infinity).frame(height: 240).clipped()
                     .clipShape(.rect(cornerRadius: HSRadius.thumb))
                     .overlay(RoundedRectangle(cornerRadius: HSRadius.thumb).strokeBorder(Color.hsLineHairline, lineWidth: 1))
             }
@@ -128,7 +139,7 @@ struct SpotCaptureView: View {
             if let saveError { Text(saveError).font(.footnote).foregroundStyle(.hsDanger) }
             Spacer()
             HStack(spacing: HSSpace.m) {
-                HSButton("Take again", kind: .secondary) { engine.redo() }.frame(maxWidth: 150)
+                HSButton("Take again", kind: .secondary, expands: false) { engine.redo() }
                 HSButton("Keep 360°", systemImage: "checkmark", isLoading: saving) { keep() }
             }
         }

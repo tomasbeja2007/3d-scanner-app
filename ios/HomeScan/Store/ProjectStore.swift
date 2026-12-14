@@ -38,6 +38,9 @@ final class ProjectStore {
     let baseURL: URL
     /// Bumped on every geometry save so views reload.
     private(set) var revision = 0
+    /// Decoded geometry per project; views read it many times per frame during capture.
+    /// Cleared by `save` and `delete`, the only writers of geometry.json.
+    @ObservationIgnored private var cache: [UUID: ProjectGeometry] = [:]
 
     init(baseURL: URL = URL.documentsDirectory.appending(path: "Projects", directoryHint: .isDirectory)) {
         self.baseURL = baseURL
@@ -54,8 +57,10 @@ final class ProjectStore {
     }
 
     func geometry(for project: Project) -> ProjectGeometry {
+        _ = revision // observe saves
         let f = files(project.id)
-        if let data = try? Data(contentsOf: f.geometry), var g = try? ProjectGeometry.decode(data) {
+        if var g = cache[project.id] ?? (try? Data(contentsOf: f.geometry)).flatMap({ try? ProjectGeometry.decode($0) }) {
+            cache[project.id] = g
             g.title = project.title
             g.reference = project.reference.isEmpty ? nil : project.reference
             g.address = project.address.isEmpty ? nil : project.address
@@ -68,6 +73,7 @@ final class ProjectStore {
     func save(_ geometry: ProjectGeometry, for project: Project) throws {
         try prepareFolders(project.id)
         try geometry.encoded(pretty: true).write(to: files(project.id).geometry, options: .atomic)
+        cache[project.id] = geometry
         refreshSummary(project, geometry: geometry)
         revision += 1
     }
@@ -83,6 +89,7 @@ final class ProjectStore {
 
     func delete(_ project: Project, in context: ModelContext) {
         try? FileManager.default.removeItem(at: files(project.id).root)
+        cache[project.id] = nil
         context.delete(project)
         try? context.save()
         revision += 1

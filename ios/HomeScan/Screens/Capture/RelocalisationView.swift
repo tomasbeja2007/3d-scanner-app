@@ -17,8 +17,13 @@ struct RelocalisationView: View {
             HSCard(padding: HSSpace.xl) {
                 VStack(alignment: .leading, spacing: HSSpace.m) {
                     HStack(spacing: HSSpace.m) {
-                        ProgressRing(progress: nil, size: 28, lineWidth: 3)
-                        Text("Finding where you left off").font(.headline).hsPrimaryText()
+                        if session.relocalizationSeconds >= 60 {
+                            Image(systemName: "exclamationmark.triangle").font(.title3).foregroundStyle(.hsWarn).frame(width: 28)
+                            Text("Still looking").font(.headline).hsPrimaryText()
+                        } else {
+                            ProgressRing(progress: nil, size: 28, lineWidth: 3)
+                            Text("Finding where you left off").font(.headline).hsPrimaryText()
+                        }
                     }
                     Text("Stand in a room you already scanned and slowly point the iPhone at its walls and furniture.")
                         .font(.subheadline).hsSecondaryText().fixedSize(horizontal: false, vertical: true)

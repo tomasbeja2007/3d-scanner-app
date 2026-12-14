@@ -11,26 +11,6 @@
    "other": "%lld rostos desfocados"
   }
  },
- "%lld files in one zip": {
-  "en": {
-   "one": "%lld file in one zip",
-   "other": "%lld files in one zip"
-  },
-  "pt": {
-   "one": "%lld ficheiro num zip",
-   "other": "%lld ficheiros num zip"
-  }
- },
- "%lld files ready": {
-  "en": {
-   "one": "%lld file ready",
-   "other": "%lld files ready"
-  },
-  "pt": {
-   "one": "%lld ficheiro pronto",
-   "other": "%lld ficheiros prontos"
-  }
- },
  "%lld files · about %@%@": {
   "en": {
    "one": "%1$lld file · about %2$@%3$@",
@@ -89,7 +69,7 @@
  "A4 at 1:100 with m², one page per floor": "A4 à escala 1:100 com m², uma página por piso",
  "About": "Acerca",
  "Add": "Adicionar",
- "Add 360° photos where buyers should stand.": "Tira fotos 360° onde os compradores devem ficar.",
+ "Add 360° photos from the spots buyers will see the home from.": "Tira fotos 360° nos pontos de onde os compradores vão ver a casa.",
  "Add a 360° photo here": "Tirar uma foto 360° aqui",
  "Add a 360° spot first": "Adiciona primeiro uma foto 360°",
  "Add one in the living room at least, so buyers can look around.": "Tira pelo menos uma na sala, para os compradores poderem olhar à volta.",
@@ -122,13 +102,22 @@
  "Don't rush or point at the floor": "Não te apresses nem apontes para o chão",
  "Done": "OK",
  "Done with this room": "Terminei esta divisão",
- "Doors and windows": "Portas e janelas",
  "English": "English",
  "Everything stays on this iPhone. No account needed.": "Tudo fica neste iPhone. Não precisas de conta.",
  "Everything stays on this iPhone: no account, no server, no tracking.": "Tudo fica neste iPhone: sem conta, sem servidor, sem rastreio.",
  "Explore the demo home": "Explorar a casa de demonstração",
  "Export": "Exportar",
- "Export defaults": "Predefinições de exportação",
+ "Export defaults": "Ao exportar",
+ "Exported. %lld files ready to share.": {
+  "en": {
+   "one": "Exported. %lld file ready to share.",
+   "other": "Exported. %lld files ready to share."
+  },
+  "pt": {
+   "one": "Exportado. %lld ficheiro pronto a partilhar.",
+   "other": "Exportado. %lld ficheiros prontos a partilhar."
+  }
+ },
  "Exports are kept so you can share them again. Scans and 360° photos are never removed here.": "As exportações ficam guardadas para as poderes partilhar de novo. As digitalizações e fotos 360° nunca são apagadas aqui.",
  "Faces are blurred automatically.": "Os rostos são desfocados automaticamente.",
  "Finding where you left off": "À procura de onde ficaste",
@@ -156,6 +145,7 @@
  "Keep 360°": "Guardar 360°",
  "Keep room": "Guardar divisão",
  "Keep scanning": "Continuar a digitalizar",
+ "Keep the iPhone in one spot and turn slowly. Exposure is locked so the photo stays even.": "Mantém o iPhone no mesmo sítio e roda devagar. A exposição fica bloqueada para a foto ficar uniforme.",
  "Keep the iPhone up between rooms": "Mantém o iPhone levantado entre divisões",
  "Language of the files": "Idioma dos ficheiros",
  "Level": "Piso",
@@ -181,13 +171,14 @@
  "Nothing was exported. Check the formats above and try again.": "Nada foi exportado. Verifica os formatos acima e tenta de novo.",
  "OK": "OK",
  "Objects": "Objetos",
- "Offline tour": "Visita offline",
+ "Offline tour": "Visita sem internet",
  "Old exports removed": "Exportações antigas apagadas",
- "One HTML file. Opens in any browser, also offline.": "Um só ficheiro HTML. Abre em qualquer navegador, mesmo sem internet.",
  "Only available for rooms scanned on this iPhone": "Só disponível para divisões digitalizadas neste iPhone",
  "Open doors are found as openings and join rooms together.": "As portas abertas são detetadas como vãos e ligam as divisões.",
  "Open every door": "Abre todas as portas",
  "Open the demo home": "Abrir a casa de demonstração",
+ "Openings": "Vãos",
+ "Opens offline in any browser": "Abre em qualquer browser, sem internet",
  "Opens on iPhone, iPad and Mac": "Abre no iPhone, iPad e Mac",
  "Opens the home": "Abre a casa",
  "Other": "Outro",
@@ -219,21 +210,22 @@
  "Rooms": "Divisões",
  "Rooms could not be joined into one model. Plans and tours still work; the USDZ uses our own model.": "Não foi possível juntar as divisões num só modelo. As plantas e as visitas funcionam na mesma; o USDZ usa o nosso próprio modelo.",
  "Rooms placed side by side": "Divisões colocadas lado a lado",
- "Rotate the iPhone around itself, not around you. Exposure is locked so the photo stays even.": "Roda o iPhone sobre si próprio, não à tua volta. A exposição fica bloqueada para a foto ficar uniforme.",
  "Save": "Guardar",
  "Save to Files": "Guardar em Ficheiros",
  "Saved as %@": "Guardada como %@",
  "Scan a home in minutes": "Digitaliza uma casa em minutos",
- "Scan again": "Digitalizar de novo",
+ "Scan again": "Repetir",
  "Scan data (JSON)": "Dados da digitalização (JSON)",
  "Scan the next room": "Digitalizar a divisão seguinte",
  "Scanned in separate parts": "Digitalizada em partes separadas",
  "Scanning needs an iPhone Pro with LiDAR. You can still open the demo home.": "A digitalização precisa de um iPhone Pro com LiDAR. Podes abrir na mesma a casa de demonstração.",
+ "Scanning room %lld": "A digitalizar a divisão %lld",
  "Scanning tips": "Dicas de digitalização",
  "Scans, 360° photos and exports on this iPhone are removed. Files you already shared are not affected.": "As digitalizações, fotos 360° e exportações neste iPhone são apagadas. Os ficheiros que já partilhaste não são afetados.",
  "Settings": "Definições",
  "Share": "Partilhar",
  "Share a floor plan with m², a 3D model and a tour that opens offline.": "Partilha uma planta com m², um modelo 3D e uma visita que abre sem internet.",
+ "Shared as one zip": "Partilhado num só zip",
  "Show the address": "Mostrar a morada",
  "Shown in the tours you share, with buttons to call or message you on WhatsApp.": "Aparece nas visitas que partilhas, com botões para te ligarem ou enviarem mensagem por WhatsApp.",
  "Slow down a little": "Mais devagar",
@@ -246,6 +238,7 @@
  "Start scanning": "Começar a digitalizar",
  "Step back from the wall": "Afasta-te da parede",
  "Step back to where you started": "Volta ao sítio onde começaste",
+ "Still looking": "Ainda à procura",
  "Still not found. You can scan the next rooms as a separate part of the home. Its plan is placed next to the others.": "Ainda não encontrámos. Podes digitalizar as próximas divisões como uma parte separada da casa. A planta fica ao lado das outras.",
  "Stop and keep saved rooms": "Parar e manter as divisões guardadas",
  "Stop scanning?": "Parar a digitalização?",
@@ -271,6 +264,7 @@
  "Type": "Tipologia",
  "Usable area": "Área útil",
  "Used by Home Scan": "Usado pelo Home Scan",
+ "Used to suggest the floor of each room. You can add floors later.": "Serve para sugerir o piso de cada divisão. Podes acrescentar pisos mais tarde.",
  "Vector plan you can edit": "Planta vetorial editável",
  "Version": "Versão",
  "Walk each room with your iPhone. Walls, doors and windows appear as you go.": "Percorre cada divisão com o iPhone. As paredes, portas e janelas aparecem à medida que avanças.",
@@ -280,8 +274,10 @@
  "Walls": "Paredes",
  "We suggest a level from the room's height. Change it if it is wrong.": "Sugerimos um piso pela altura da divisão. Muda-o se estiver errado.",
  "WhatsApp (if different)": "WhatsApp (se for diferente)",
- "You can scan another floor later.": "Podes digitalizar outro piso mais tarde.",
  "Your contact card": "O teu cartão de contacto",
+ "e.g. REF-0423": "ex.: REF-0423",
+ "e.g. Rua Capitão Leitão 12, Almada": "ex.: Rua Capitão Leitão 12, Almada",
+ "e.g. T2 Almada": "ex.: T2 Almada",
  "iPhone is getting warm. Finish this room soon.": "O iPhone está a aquecer. Termina esta divisão em breve.",
  "iPhone is too warm. Finish this room and let it cool.": "O iPhone está demasiado quente. Termina esta divisão e deixa-o arrefecer.",
  "≈ %@": "≈ %@"

@@ -8,7 +8,7 @@ const CALLS = [
   'Text', 'Button', 'HSButton', 'Label', 'Toggle', 'Picker', 'TextField', 'Menu',
   'SectionHeader\\(title:', 'navigationTitle\\(Text', 'confirmationDialog', 'alert',
   'String\\(localized:', 'title:', 'message:', 'trailing:', 'label:', 'detail:', 'text:', 'footer:',
-  'point\\("[^"]*",', 'field\\(', 'tip\\("[^"]*",', 'count\\([^,()]+,', 'modeChip\\(\\.[a-z]+,', 'group\\(', 'textRow\\(',
+  'point\\("[^"]*",', 'field\\(', 'tip\\("[^"]*",', 'count\\([^,()]+,', 'modeChip\\(\\.[a-z]+,', 'group\\(', 'textRow\\("[^"]*",', 'prompt:',
   'prompt: Text', 'formatGroup\\(',
 ];
 // `case .x: "…"` lines inside LocalizedStringResource switches.

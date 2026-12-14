@@ -35,6 +35,11 @@ targets:
       - path: HomeScan
         excludes:
           - "Resources/Fonts/*.txt"
+          - "Resources/DemoProject/**"
+      # Folder reference: keeps DemoProject/ (geometry.json, panos/, demo.usdz) as a folder in the bundle.
+      - path: HomeScan/Resources/DemoProject
+        type: folder
+        buildPhase: resources
     dependencies:
       - package: HomeScanCore
         product: HomeScanCore

@@ -27,7 +27,7 @@ struct ComponentGalleryView: View {
 
                 SectionHeader(title: "Data")
                 HSCard {
-                    Grid { GridRow { MetricTile(value: "T2", label: "Type"); MetricTile(value: "≈ 72,4 m²", label: "Usable area") } }
+                    Grid { GridRow { MetricTile(value: "T2", label: "Type"); MetricTile(value: "72,4 m²", label: "Usable area", approximate: true) } }
                 }
                 HStack(spacing: HSSpace.xl) {
                     ProgressRing(progress: progress, label: progress.formatted(.percent.precision(.fractionLength(0))))

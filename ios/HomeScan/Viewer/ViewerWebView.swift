@@ -1,6 +1,7 @@
 import SwiftUI
 import WebKit
 import HomeScanCore
+import os
 
 enum ViewerMode: String, Sendable { case dollhouse, plan, pano }
 

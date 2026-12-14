@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+  <radialGradient id="bg" cx="0.5" cy="0.38" r="0.8"><stop offset="0" stop-color="#1A1F26"/><stop offset="1" stop-color="#0A0C0F"/></radialGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="plane" gradientUnits="userSpaceOnUse" x1="561.9" y1="721.7" x2="561.9" y2="372.0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#000"/>
+  <polygon points="458.8,491.0 861.5,723.5 565.2,894.6 162.5,662.1" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M399.6 525.3 L802.3 757.8" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="12"/>
+  <path d="M340.3 559.5 L743.0 792.0" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="12"/>
+  <path d="M281.0 593.7 L683.7 826.2" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="12"/>
+  <path d="M221.7 627.9 L624.4 860.4" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="12"/>
+  <path d="M458.8 491.0 L861.5 723.5 L861.5 485.4 L458.8 252.9 Z" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M458.8 491.0 L334.4 562.9 L334.4 372.4 L239.5 427.2 L239.5 617.7 L162.5 662.1 L162.5 424.1 L458.8 252.9 Z" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M458.8 226.9 L884.1 472.4 L861.5 485.4 L458.8 252.9 L162.5 424.1 L139.9 411.0 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M861.5 723.5 L884.1 710.5 L884.1 472.4" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M162.5 662.1 L139.9 649.1 L139.9 411.0" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M334.4 372.4 L311.8 359.4 L217.0 414.2 L239.5 427.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="14" stroke-linejoin="round"/>
+  <polygon points="710.1,636.1 413.7,807.2 413.7,457.6 710.1,286.4" fill="url(#plane)"/>
+  <path d="M710.1 636.1 L413.7 807.2" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/>
+  <path d="M413.7 807.2 L413.7 457.6" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="597.5" cy="701.1" r="160" fill="url(#glow)"/>
+  <circle cx="597.5" cy="701.1" r="44" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,11 @@
+node_modules/
+.build/
+.swiftpm/
+dist/
+web/test-results/
+web/playwright-report/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+.DS_Store
+/tmp/

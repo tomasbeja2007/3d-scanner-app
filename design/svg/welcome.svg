@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <defs><radialGradient id="wg"><stop offset="0" stop-color="#3DF2C6" stop-opacity="0.75"/><stop offset="1" stop-color="#3DF2C6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wp" gradientUnits="userSpaceOnUse" x1="191.6" y1="213.0" x2="191.6" y2="84.0"><stop offset="0" stop-color="#3DF2C6" stop-opacity="0.55"/><stop offset="1" stop-color="#3DF2C6" stop-opacity="0.02"/></linearGradient></defs>
+  <polygon points="150.0,120.0 312.4,213.8 192.9,282.8 30.5,189.0" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M126.1 133.8 L288.5 227.6" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M102.2 147.6 L264.6 241.3" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M78.3 161.4 L240.7 255.2" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M54.4 175.2 L216.8 268.9" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M150.0 120.0 L312.4 213.8 L312.4 129.8 L150.0 36.0 Z" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150.0 120.0 L99.8 149.0 L99.8 81.8 L61.6 103.9 L61.6 171.1 L30.5 189.0 L30.5 105.0 L150.0 36.0 Z" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M150.0 25.5 L321.5 124.5 L312.4 129.8 L150.0 36.0 L30.5 105.0 L21.4 99.8 Z" fill="rgba(243,245,248,0.85)" stroke="rgba(243,245,248,0.85)" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M312.4 213.8 L321.5 208.5 L321.5 124.5" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M30.5 189.0 L21.4 183.8 L21.4 99.8" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M99.8 81.8 L90.7 76.5 L52.5 98.6 L61.6 103.9" fill="none" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.6" stroke-width="1.4" stroke-linejoin="round"/>
+  <polygon points="251.3,178.5 131.8,247.5 131.8,118.5 251.3,49.5" fill="url(#wp)"/>
+  <path d="M251.3 178.5 L131.8 247.5" stroke="#3DF2C6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M131.8 247.5 L131.8 118.5" stroke="#3DF2C6" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="205.9" cy="204.7" r="16" fill="url(#wg)"/>
+  <circle cx="205.9" cy="204.7" r="4.4" fill="#3DF2C6"/>
+  <g transform="translate(190.0 142.5) rotate(-12)">
+    <rect x="-22" y="-40" width="44" height="80" rx="9" fill="#0A0C0F" stroke="rgba(243,245,248,0.85)" stroke-width="2"/>
+    <rect x="-14" y="-32" width="12" height="12" rx="3" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2"/>
+    <circle cx="9" cy="-26" r="3" fill="#3DF2C6"/>
+  </g>
+</svg>

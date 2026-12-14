@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <defs><radialGradient id="tgdo"><stop offset="0" stop-color="#3DF2C6" stop-opacity="0.75"/><stop offset="1" stop-color="#3DF2C6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tpdo" gradientUnits="userSpaceOnUse" x1="145.5" y1="127.0" x2="145.5" y2="47.9"><stop offset="0" stop-color="#3DF2C6" stop-opacity="0.55"/><stop offset="1" stop-color="#3DF2C6" stop-opacity="0.02"/></linearGradient></defs>
+  <polygon points="120.0,70.0 219.6,127.5 146.3,169.8 46.7,112.3" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M105.3 78.5 L204.9 136.0" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M90.7 86.9 L190.3 144.4" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M76.0 95.4 L175.6 152.9" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M61.4 103.9 L161.0 161.4" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M120.0 70.0 L219.6 127.5 L219.6 76.0 L120.0 18.5 Z" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M120.0 70.0 L89.2 87.8 L89.2 46.6 L65.8 60.1 L65.8 101.3 L46.7 112.3 L46.7 60.8 L120.0 18.5 Z" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M120.0 12.0 L225.2 72.8 L219.6 76.0 L120.0 18.5 L46.7 60.8 L41.1 57.6 Z" fill="rgba(243,245,248,0.85)" stroke="rgba(243,245,248,0.85)" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M219.6 127.5 L225.2 124.3 L225.2 72.8" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M46.7 112.3 L41.1 109.1 L41.1 57.6" fill="none" stroke="rgba(243,245,248,0.85)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M89.2 46.6 L83.6 43.3 L60.2 56.9 L65.8 60.1" fill="none" stroke="rgba(243,245,248,0.85)" stroke-opacity="0.6" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M64.2 116.0 L120.0 148.2" stroke="#3DF2C6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <circle cx="120.0" cy="148.2" r="4" fill="#3DF2C6"/>
+</svg>

@@ -29,14 +29,15 @@
 - [x] tools/validate-exports.sh: gltf-validator 0 errors, trimesh OBJ/GLB bounds, ezdxf audit, resvg SVG, CSV locales, Nerfstudio golden, exiftool GPano
 
 ## M4 Offline viewer
-- [ ] Dollhouse
-- [ ] Planta
-- [ ] 360°
-- [ ] The Dive
-- [ ] Contact card + rooms drawer
-- [ ] i18n PT/EN
-- [ ] Single-file build + data injection marker
-- [ ] Playwright: screenshots, calibration test, zero-network test, size check (< 15 MB)
+_Done: 51 vitest (incl. cross-check of segments + plan layout against Core's plan.svg), 16 Playwright e2e (modes, Dive timing, reduced motion, calibration, zero network, size, bridge, no-WebGL), screenshots in design/screenshots/viewer/._
+- [x] Dollhouse
+- [x] Planta
+- [x] 360°
+- [x] The Dive
+- [x] Contact card + rooms drawer
+- [x] i18n PT/EN
+- [x] Single-file build + data injection marker
+- [x] Playwright: screenshots, calibration test, zero-network test, size check (< 15 MB)
 
 ## M5 iOS foundation
 - [ ] project.yml, Base.xcconfig, Info.plist keys, PrivacyInfo, xcstrings

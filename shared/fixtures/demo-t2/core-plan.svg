@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>T2 Almada · Rua Capitão Leitão</title>
+<rect width="210" height="297" fill="#FFFFFF"/>
+<g id="rooms">
+<path d="M42.33 177.83 L117 177.83 L117 132.77 L75.4 132.77 L75.4 116.5 L42.33 116.5 Z" fill="#F1F3F5"/>
+<path d="M118.6 177.83 L167.67 177.83 L167.67 132.77 L118.6 132.77 Z" fill="#F1F3F5"/>
+<path d="M77 131.17 L167.67 131.17 L167.67 100.77 L137.27 100.77 L137.27 116.5 L77 116.5 Z" fill="#F1F3F5"/>
+<path d="M42.33 114.9 L93 114.9 L93 68.5 L42.33 68.5 Z" fill="#F1F3F5"/>
+<path d="M94.6 114.9 L135.67 114.9 L135.67 68.5 L94.6 68.5 Z" fill="#F1F3F5"/>
+<path d="M137.27 99.17 L167.67 99.17 L167.67 68.5 L137.27 68.5 Z" fill="#F1F3F5"/>
+<path d="M50.33 199.83 L106.33 199.83 L106.33 180.5 L50.33 180.5 Z" fill="#FFFFFF" stroke="#5E6570" stroke-width="0.2" stroke-dasharray="1 0.8"/>
+</g>
+<g id="walls" fill="#16181A">
+<path d="M39.67 180.5 L62.33 180.5 L62.33 177.83 L39.67 177.83 Z"/>
+<path d="M94.33 180.5 L119.13 180.5 L119.13 177.83 L94.33 177.83 Z"/>
+<path d="M39.67 114.37 L39.67 180.5 L42.33 180.5 L42.33 114.37 Z"/>
+<path d="M118.6 179.97 L118.6 131.17 L117 131.17 L117 179.97 Z"/>
+<path d="M118.6 131.17 L106.33 131.17 L106.33 132.77 L118.6 132.77 Z"/>
+<path d="M87.67 131.17 L75.4 131.17 L75.4 132.77 L87.67 132.77 Z"/>
+<path d="M77 132.77 L77 114.9 L75.4 114.9 L75.4 132.77 Z"/>
+<path d="M116.47 180.5 L170.33 180.5 L170.33 177.83 L116.47 177.83 Z"/>
+<path d="M170.33 180.5 L170.33 130.63 L167.67 130.63 L167.67 180.5 Z"/>
+<path d="M169.8 131.17 L162.33 131.17 L162.33 132.77 L169.8 132.77 Z"/>
+<path d="M151.67 131.17 L117 131.17 L117 132.77 L151.67 132.77 Z"/>
+<path d="M170.33 133.3 L170.33 121.17 L167.67 121.17 L167.67 133.3 Z"/>
+<path d="M170.33 109.17 L170.33 98.63 L167.67 98.63 L167.67 109.17 Z"/>
+<path d="M40.2 116.5 L79.67 116.5 L79.67 114.9 L40.2 114.9 Z"/>
+<path d="M90.33 116.5 L94.6 116.5 L94.6 114.9 L90.33 114.9 Z"/>
+<path d="M39.67 65.83 L39.67 117.03 L42.33 117.03 L42.33 65.83 Z"/>
+<path d="M95.13 65.83 L39.67 65.83 L39.67 68.5 L95.13 68.5 Z"/>
+<path d="M94.6 116.5 L94.6 66.37 L93 66.37 L93 116.5 Z"/>
+<path d="M93 116.5 L97 116.5 L97 114.9 L93 114.9 Z"/>
+<path d="M107.67 116.5 L137.27 116.5 L137.27 114.9 L107.67 114.9 Z"/>
+<path d="M137.8 65.83 L92.47 65.83 L92.47 68.5 L137.8 68.5 Z"/>
+<path d="M137.27 116.5 L137.27 66.37 L135.67 66.37 L135.67 116.5 Z"/>
+<path d="M170.33 65.83 L135.13 65.83 L135.13 68.5 L170.33 68.5 Z"/>
+<path d="M170.33 101.3 L170.33 65.83 L167.67 65.83 L167.67 101.3 Z"/>
+<path d="M135.67 100.77 L140.33 100.77 L140.33 99.17 L135.67 99.17 Z"/>
+<path d="M149.67 100.77 L169.8 100.77 L169.8 99.17 L149.67 99.17 Z"/>
+<path d="M49 201.17 L107.67 201.17 L107.67 199.83 L49 199.83 Z"/>
+<path d="M49 179.83 L49 201.17 L50.33 201.17 L50.33 179.83 Z"/>
+<path d="M107.67 201.17 L107.67 179.83 L106.33 179.83 L106.33 201.17 Z"/>
+</g>
+<g id="windows" stroke="#16181A" stroke-width="0.18">
+<path d="M39.67 141.83 L39.67 160.5 L42.33 160.5 L42.33 141.83 Z" fill="#FFFFFF"/>
+<line x1="40.56" y1="141.83" x2="40.56" y2="160.5"/>
+<line x1="41.44" y1="141.83" x2="41.44" y2="160.5"/>
+<path d="M135.67 180.5 L151.67 180.5 L151.67 177.83 L135.67 177.83 Z" fill="#FFFFFF"/>
+<line x1="135.67" y1="179.61" x2="151.67" y2="179.61"/>
+<line x1="135.67" y1="178.72" x2="151.67" y2="178.72"/>
+<path d="M77 65.83 L58.33 65.83 L58.33 68.5 L77 68.5 Z" fill="#FFFFFF"/>
+<line x1="77" y1="66.72" x2="58.33" y2="66.72"/>
+<line x1="77" y1="67.61" x2="58.33" y2="67.61"/>
+<path d="M123.13 65.83 L107.13 65.83 L107.13 68.5 L123.13 68.5 Z" fill="#FFFFFF"/>
+<line x1="123.13" y1="66.72" x2="107.13" y2="66.72"/>
+<line x1="123.13" y1="67.61" x2="107.13" y2="67.61"/>
+<path d="M157 65.83 L149 65.83 L149 68.5 L157 68.5 Z" fill="#FFFFFF"/>
+<line x1="157" y1="66.72" x2="149" y2="66.72"/>
+<line x1="157" y1="67.61" x2="149" y2="67.61"/>
+</g>
+<g id="doors" stroke="#16181A" stroke-width="0.18" fill="none">
+<line x1="162.33" y1="132.77" x2="162.33" y2="143.43"/>
+<path d="M162.33 143.43 A10.67 10.67 0 0 1 151.67 132.77" stroke-dasharray="0.8 0.6"/>
+<line x1="167.67" y1="121.17" x2="155.67" y2="121.17"/>
+<path d="M155.67 121.17 A12 12 0 0 1 167.67 109.17" stroke-dasharray="0.8 0.6"/>
+<line x1="79.67" y1="114.9" x2="79.67" y2="104.23"/>
+<path d="M79.67 104.23 A10.67 10.67 0 0 1 90.33 114.9" stroke-dasharray="0.8 0.6"/>
+<line x1="97" y1="114.9" x2="97" y2="104.23"/>
+<path d="M97 104.23 A10.67 10.67 0 0 1 107.67 114.9" stroke-dasharray="0.8 0.6"/>
+<line x1="140.33" y1="99.17" x2="140.33" y2="89.83"/>
+<path d="M140.33 89.83 A9.33 9.33 0 0 1 149.67 99.17" stroke-dasharray="0.8 0.6"/>
+</g>
+<g id="labels" text-anchor="middle">
+<text x="65.67" y="153.81" font-size="3.2" font-weight="600" fill="#16181A">Sala</text>
+<text x="65.67" y="156.93" font-size="2.4" fill="#5E6570">22,0 m²</text>
+<text x="143.13" y="154.94" font-size="3.2" font-weight="600" fill="#16181A">Cozinha</text>
+<text x="143.13" y="158.06" font-size="2.4" fill="#5E6570">12,4 m²</text>
+<text x="148.08" y="115.61" font-size="3.2" font-weight="600" fill="#16181A">Hall</text>
+<text x="148.08" y="118.73" font-size="2.4" fill="#5E6570">10,2 m²</text>
+<text x="67.67" y="91.34" font-size="3.2" font-weight="600" fill="#16181A">Quarto</text>
+<text x="67.67" y="94.46" font-size="2.4" fill="#5E6570">13,2 m²</text>
+<text x="115.13" y="91.34" font-size="3.2" font-weight="600" fill="#16181A">Quarto 2</text>
+<text x="115.13" y="94.46" font-size="2.4" fill="#5E6570">10,7 m²</text>
+<text x="152.47" y="83.48" font-size="3.17" font-weight="600" fill="#16181A">Casa de banho</text>
+<text x="152.47" y="86.57" font-size="2.38" fill="#5E6570">5,2 m²</text>
+<text x="78.33" y="189.81" font-size="3.2" font-weight="600" fill="#16181A">Varanda</text>
+<text x="78.33" y="192.93" font-size="2.4" fill="#5E6570">6,1 m²</text>
+</g>
+<g id="scale" fill="#16181A" font-size="2.4">
+<rect x="14" y="261" width="13.33" height="1.2"/><rect x="27.33" y="261" width="13.33" height="1.2" fill="none" stroke="#16181A" stroke-width="0.2"/>
+<text x="14" y="259.8">0</text><text x="40.67" y="259.8" text-anchor="middle">2 m</text>
+<text x="44.67" y="262.2" fill="#5E6570">1:75 (A4)</text>
+<path d="M192 255 L194 261 L192 259.8 L190 261 Z"/><text x="192" y="265" text-anchor="middle" font-size="2.6" font-weight="600">N</text>
+</g>
+<g id="title" fill="#16181A">
+<line x1="14" y1="265" x2="196" y2="265" stroke="#5E6570" stroke-width="0.15"/>
+<text x="14" y="272" font-size="5" font-weight="700">T2 Almada · Rua Capitão Leitão</text>
+<text x="14" y="277.5" font-size="3" fill="#5E6570">Planta · Piso 0 · Rua Capitão Leitão 12, 2800-133 Almada</text>
+<text x="196" y="272" font-size="4" font-weight="600" text-anchor="end">T2 · Área útil ≈ 73,7 m² + 6,1 m² exterior</text>
+<text x="196" y="277.5" font-size="2.6" fill="#5E6570" text-anchor="end">Aproximado. Não é uma medição oficial. · Feito com Home Scan</text>
+</g>
+</svg>

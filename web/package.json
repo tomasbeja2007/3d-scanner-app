@@ -1,0 +1,27 @@
+{
+  "name": "home-scan-viewer",
+  "private": true,
+  "type": "module",
+  "description": "Home Scan offline tour viewer — builds to one self-contained HTML file.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test --trace off",
+    "screenshots": "SCREENSHOTS=1 playwright test tests/e2e/screenshots.spec.ts --trace off"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.8",
+    "@types/three": "0.187.0",
+    "jpeg-js": "0.4.4",
+    "typescript": "5.9.3",
+    "vite": "8.4.2",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "5.1.2"
+  }
+}

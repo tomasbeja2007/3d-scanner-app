@@ -1,0 +1,653 @@
+[
+  {
+    "openings" : [
+      {
+        "kind" : "opening",
+        "openingId" : "sala-s-o1",
+        "u0" : 1.5999999999999999,
+        "u1" : 4,
+        "wallId" : "sala-s",
+        "y0" : 0,
+        "y1" : 2.2
+      }
+    ],
+    "roomId" : "sala",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.5999999999999999,
+        "wallId" : "sala-s",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.5999999999999999,
+        "u1" : 4,
+        "wallId" : "sala-s",
+        "y0" : 2.2,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 4,
+        "u1" : 5.76,
+        "wallId" : "sala-s",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "sala-s"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "window",
+        "openingId" : "sala-w-o1",
+        "u0" : 1.9600000000000002,
+        "u1" : 3.3600000000000003,
+        "wallId" : "sala-w",
+        "y0" : 0.9,
+        "y1" : 2.2
+      }
+    ],
+    "roomId" : "sala",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.9600000000000002,
+        "wallId" : "sala-w",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.9600000000000002,
+        "u1" : 3.3600000000000003,
+        "wallId" : "sala-w",
+        "y0" : 0,
+        "y1" : 0.9
+      },
+      {
+        "u0" : 1.9600000000000002,
+        "u1" : 3.3600000000000003,
+        "wallId" : "sala-w",
+        "y0" : 2.2,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 3.3600000000000003,
+        "u1" : 4.76,
+        "wallId" : "sala-w",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "sala-w"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "sala",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 3.54,
+        "wallId" : "sala-e",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "sala-e"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "opening",
+        "openingId" : "sala-n-o1",
+        "u0" : 0.8600000000000001,
+        "u1" : 2.26,
+        "wallId" : "sala-n",
+        "y0" : 0,
+        "y1" : 2.1
+      }
+    ],
+    "roomId" : "sala",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 0.8600000000000001,
+        "wallId" : "sala-n",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.8600000000000001,
+        "u1" : 2.26,
+        "wallId" : "sala-n",
+        "y0" : 2.1,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 2.26,
+        "u1" : 3.12,
+        "wallId" : "sala-n",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "sala-n"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "sala",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.2200000000000002,
+        "wallId" : "sala-ne",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "sala-ne"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "window",
+        "openingId" : "cozinha-s-o1",
+        "u0" : 1.3399999999999999,
+        "u1" : 2.54,
+        "wallId" : "cozinha-s",
+        "y0" : 1,
+        "y1" : 2.1
+      }
+    ],
+    "roomId" : "cozinha",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.3399999999999999,
+        "wallId" : "cozinha-s",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.3399999999999999,
+        "u1" : 2.54,
+        "wallId" : "cozinha-s",
+        "y0" : 0,
+        "y1" : 1
+      },
+      {
+        "u0" : 1.3399999999999999,
+        "u1" : 2.54,
+        "wallId" : "cozinha-s",
+        "y0" : 2.1,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 2.54,
+        "u1" : 3.84,
+        "wallId" : "cozinha-s",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "cozinha-s"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "cozinha",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 3.54,
+        "wallId" : "cozinha-e",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "cozinha-e"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "door",
+        "openingId" : "cozinha-n-o1",
+        "u0" : 0.5,
+        "u1" : 1.3,
+        "wallId" : "cozinha-n",
+        "y0" : 0,
+        "y1" : 2.05
+      }
+    ],
+    "roomId" : "cozinha",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 0.5,
+        "wallId" : "cozinha-n",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.5,
+        "u1" : 1.3,
+        "wallId" : "cozinha-n",
+        "y0" : 2.05,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.3,
+        "u1" : 3.84,
+        "wallId" : "cozinha-n",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "cozinha-n"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "door",
+        "openingId" : "hall-e-o1",
+        "u0" : 0.81,
+        "u1" : 1.71,
+        "wallId" : "hall-e",
+        "y0" : 0,
+        "y1" : 2.1
+      }
+    ],
+    "roomId" : "hall",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 0.81,
+        "wallId" : "hall-e",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.81,
+        "u1" : 1.71,
+        "wallId" : "hall-e",
+        "y0" : 2.1,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.71,
+        "u1" : 2.4,
+        "wallId" : "hall-e",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "hall-e"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "door",
+        "openingId" : "quarto-s-o1",
+        "u0" : 2.9,
+        "u1" : 3.6999999999999997,
+        "wallId" : "quarto-s",
+        "y0" : 0,
+        "y1" : 2.05
+      }
+    ],
+    "roomId" : "quarto",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 2.9,
+        "wallId" : "quarto-s",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 2.9,
+        "u1" : 3.6999999999999997,
+        "wallId" : "quarto-s",
+        "y0" : 2.05,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 3.6999999999999997,
+        "u1" : 3.96,
+        "wallId" : "quarto-s",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-s"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "quarto",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 3.6400000000000006,
+        "wallId" : "quarto-w",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-w"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "window",
+        "openingId" : "quarto-n-o1",
+        "u0" : 1.26,
+        "u1" : 2.66,
+        "wallId" : "quarto-n",
+        "y0" : 0.9,
+        "y1" : 2.2
+      }
+    ],
+    "roomId" : "quarto",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.26,
+        "wallId" : "quarto-n",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.26,
+        "u1" : 2.66,
+        "wallId" : "quarto-n",
+        "y0" : 0,
+        "y1" : 0.9
+      },
+      {
+        "u0" : 1.26,
+        "u1" : 2.66,
+        "wallId" : "quarto-n",
+        "y0" : 2.2,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 2.66,
+        "u1" : 3.96,
+        "wallId" : "quarto-n",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-n"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "quarto",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 3.6400000000000006,
+        "wallId" : "quarto-e",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-e"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "door",
+        "openingId" : "quarto-2-s-o1",
+        "u0" : 0.24,
+        "u1" : 1.04,
+        "wallId" : "quarto-2-s",
+        "y0" : 0,
+        "y1" : 2.05
+      }
+    ],
+    "roomId" : "quarto-2",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 0.24,
+        "wallId" : "quarto-2-s",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.24,
+        "u1" : 1.04,
+        "wallId" : "quarto-2-s",
+        "y0" : 2.05,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.04,
+        "u1" : 3.1999999999999997,
+        "wallId" : "quarto-2-s",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-2-s"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "window",
+        "openingId" : "quarto-2-n-o1",
+        "u0" : 1,
+        "u1" : 2.2,
+        "wallId" : "quarto-2-n",
+        "y0" : 0.9,
+        "y1" : 2.2
+      }
+    ],
+    "roomId" : "quarto-2",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1,
+        "wallId" : "quarto-2-n",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1,
+        "u1" : 2.2,
+        "wallId" : "quarto-2-n",
+        "y0" : 0,
+        "y1" : 0.9
+      },
+      {
+        "u0" : 1,
+        "u1" : 2.2,
+        "wallId" : "quarto-2-n",
+        "y0" : 2.2,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 2.2,
+        "u1" : 3.1999999999999997,
+        "wallId" : "quarto-2-n",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-2-n"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "quarto-2",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 3.6400000000000006,
+        "wallId" : "quarto-2-e",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "quarto-2-e"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "window",
+        "openingId" : "wc-n-o1",
+        "u0" : 0.8999999999999999,
+        "u1" : 1.5,
+        "wallId" : "wc-n",
+        "y0" : 1.5,
+        "y1" : 2.1
+      }
+    ],
+    "roomId" : "casa-de-banho",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 0.8999999999999999,
+        "wallId" : "wc-n",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.8999999999999999,
+        "u1" : 1.5,
+        "wallId" : "wc-n",
+        "y0" : 0,
+        "y1" : 1.5
+      },
+      {
+        "u0" : 0.8999999999999999,
+        "u1" : 1.5,
+        "wallId" : "wc-n",
+        "y0" : 2.1,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 1.5,
+        "u1" : 2.4400000000000004,
+        "wallId" : "wc-n",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "wc-n"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "casa-de-banho",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 2.460000000000001,
+        "wallId" : "wc-e",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "wc-e"
+  },
+  {
+    "openings" : [
+      {
+        "kind" : "door",
+        "openingId" : "wc-s-o1",
+        "u0" : 0.29000000000000004,
+        "u1" : 0.99,
+        "wallId" : "wc-s",
+        "y0" : 0,
+        "y1" : 2.05
+      }
+    ],
+    "roomId" : "casa-de-banho",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 0.29000000000000004,
+        "wallId" : "wc-s",
+        "y0" : 0,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.29000000000000004,
+        "u1" : 0.99,
+        "wallId" : "wc-s",
+        "y0" : 2.05,
+        "y1" : 2.6
+      },
+      {
+        "u0" : 0.99,
+        "u1" : 2.4400000000000004,
+        "wallId" : "wc-s",
+        "y0" : 0,
+        "y1" : 2.6
+      }
+    ],
+    "wallId" : "wc-s"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "varanda",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 4.3,
+        "wallId" : "varanda-s",
+        "y0" : 0,
+        "y1" : 1
+      }
+    ],
+    "wallId" : "varanda-s"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "varanda",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.5,
+        "wallId" : "varanda-w",
+        "y0" : 0,
+        "y1" : 1
+      }
+    ],
+    "wallId" : "varanda-w"
+  },
+  {
+    "openings" : [
+
+    ],
+    "roomId" : "varanda",
+    "segments" : [
+      {
+        "u0" : 0,
+        "u1" : 1.5,
+        "wallId" : "varanda-e",
+        "y0" : 0,
+        "y1" : 1
+      }
+    ],
+    "wallId" : "varanda-e"
+  }
+]

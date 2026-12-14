@@ -9,6 +9,7 @@ import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { copyFileSync } from 'node:fs';
 import jpeg from 'jpeg-js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -297,6 +298,9 @@ try {
 try {
   const tmp = join(root, 'tmp-out/fixture-usdz');
   execFileSync(swift, ['run', '-q', 'homescan-core-cli', 'all', join(outDir, 'geometry.json'), tmp], { cwd: core, stdio: 'ignore' });
+  // Core outputs the web viewer cross-checks against (web/tests/unit/crosscheck.test.ts).
+  copyFileSync(join(tmp, 'segments.json'), join(outDir, 'core-segments.json'));
+  copyFileSync(join(tmp, 'plan.svg'), join(outDir, 'core-plan.svg'));
   execFileSync('python3', [join(root, 'tools/gen-usdz.py'), join(tmp, 'house.glb'), join(outDir, 'demo.usdz')], { stdio: 'inherit' });
 } catch {
   console.warn('! usd-core unavailable; demo.usdz not generated. The demo USDZ row shows "Not available in demo".');

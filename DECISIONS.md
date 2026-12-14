@@ -28,3 +28,15 @@ One line each: the call, and why.
 - Target planner: portrait capture, so horizontal FOV comes from the sensor's short side; ring 0 has 10–11 targets and ±50° rings 7 each with ≥ 25 % overlap (22–23 total + zenith) on 13 Pro … 17 Pro intrinsics. — spec says "about 12 / 8 / 8"; the computed counts keep the overlap guarantee with fewer captures.
 - `demo.usdz` is built with usd-core from the Core GLB (`tools/gen-usdz.py`); UsdValidation reports 0 errors. On device the app always uses RoomPlan's own USDZ export (never hand-written USDZ); the demo/mock path ships this fixture file.
 - usd-core 26.11 has no `ComplianceChecker`; validation uses the `UsdValidation` framework instead.
+- Viewer "Planta" is a lit paper sheet (plan.paper) on the dark stage, not a dark plan. — matches the exported PDF/SVG exactly and reads as "lightbox"; dark plans would need a second set of plan tokens.
+- Viewer plan text is drawn at 100× and scaled 0.01: Chromium drops SVG text with font-size < 1 user unit in metre viewBoxes.
+- In the viewer plan only, labels move clear of 360° dots (Core exports have no dots, so FloorPlanLayout stays identical; the cross-check test compares layout before this nudge).
+- Active mode segment is neutral (bg.elevated), not accent: accent is reserved for 360° spots and the WhatsApp button so each screen keeps one accent role.
+- WhatsApp greeting keeps the spec's "Olá!" — it is the visitor's own message to the agent, not UI copy; the no-exclamation test exempts only that key.
+- Facade walls fade when the camera is on their outer side (probe 20 cm outside the wall not inside any interior room); interior walls never fade. — simple, stable, no per-frame raycasts.
+- Dive path: quadratic Bézier whose control point sits 35 % along the way at 35 % of the height drop → steep start, level arrival at eye height. FOV 50→75, pano opacity 0 until 550 ms then linear to 1.
+- Virtual clock (`?test` pauses; `advance(ms)`, `seek(t)`) so e2e tests freeze any Dive frame deterministically on SwiftShader.
+- Panorama sphere samples by direction in the fragment shader (equirect formula from COORDINATES.md) with NoColorSpace textures: exact colours, no seam from sphere UVs; the calibration e2e test checks all six axes.
+- Gyro uses the standard alpha/beta/gamma → quaternion mapping; yaw is relative to where motion was switched on (no compass). Listed in KNOWN_RISKS.
+- The bundle never contains the marker literally (`/^__HOMESCAN_[A-Z]+_[A-Z]+__$/` test) so Core's first-occurrence `inject` always hits the `<script id="tour-data">`; postbuild fails if the marker count ≠ 1.
+- Export panoramas are box-downsampled to 2048×1024 and re-encoded at q80 by the postbuild for the demo tour; on device the same step happens in Swift (PanoJPEGWriter).

@@ -1,0 +1,2378 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    " · shared as one zip": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · partilhados num zip"
+          }
+        }
+      }
+    },
+    "%@ free on this iPhone": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ livres neste iPhone"
+          }
+        }
+      }
+    },
+    "%lld faces blurred": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld face blurred"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld faces blurred"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rosto desfocado"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rostos desfocados"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld files in one zip": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld file in one zip"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld files in one zip"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ficheiro num zip"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ficheiros num zip"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld files ready": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld file ready"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld files ready"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ficheiro pronto"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld ficheiros prontos"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld files · about %@%@": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld file · about %2$@%3$@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld files · about %2$@%3$@"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld ficheiro · cerca de %2$@%3$@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld ficheiros · cerca de %2$@%3$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld photos taken": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld of %2$lld photos taken"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld fotos tiradas"
+          }
+        }
+      }
+    },
+    "%lld rooms": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld room"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rooms"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld divisão"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld divisões"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld rooms · ≈ %@": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld room · ≈ %@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld rooms · ≈ %@"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld divisão · ≈ %@"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld divisões · ≈ %@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld walls · %lld openings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld walls · %2$lld openings"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld paredes · %2$lld vãos"
+          }
+        }
+      }
+    },
+    "360°": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "360°"
+          }
+        }
+      }
+    },
+    "360° photos": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos 360°"
+          }
+        }
+      }
+    },
+    "360° photos from the middle": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos 360° a partir do centro"
+          }
+        }
+      }
+    },
+    "3D": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3D"
+          }
+        }
+      }
+    },
+    "3D model (GLB)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo 3D (GLB)"
+          }
+        }
+      }
+    },
+    "3D model (OBJ)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo 3D (OBJ)"
+          }
+        }
+      }
+    },
+    "3D model (USDZ)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo 3D (USDZ)"
+          }
+        }
+      }
+    },
+    "3D preview of the room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pré-visualização 3D da divisão"
+          }
+        }
+      }
+    },
+    "A scan needs about %@ free. This iPhone has %@. Remove old exports in Settings or free space in iPhone Storage.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma digitalização precisa de cerca de %1$@ livres. Este iPhone tem %2$@. Apaga exportações antigas nas Definições ou liberta espaço em Armazenamento do iPhone."
+          }
+        }
+      }
+    },
+    "A4 at 1:100 with m², one page per floor": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A4 à escala 1:100 com m², uma página por piso"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar"
+          }
+        }
+      }
+    },
+    "Add 360° photos where buyers should stand.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tira fotos 360° onde os compradores devem ficar."
+          }
+        }
+      }
+    },
+    "Add a 360° photo here": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tirar uma foto 360° aqui"
+          }
+        }
+      }
+    },
+    "Add a 360° spot first": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adiciona primeiro uma foto 360°"
+          }
+        }
+      }
+    },
+    "Add one in the living room at least, so buyers can look around.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tira pelo menos uma na sala, para os compradores poderem olhar à volta."
+          }
+        }
+      }
+    },
+    "Add the demo home again": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar de novo a casa de demonstração"
+          }
+        }
+      }
+    },
+    "Add your details in Settings first": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adiciona primeiro os teus dados nas Definições"
+          }
+        }
+      }
+    },
+    "Address (optional)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morada (opcional)"
+          }
+        }
+      }
+    },
+    "Agency": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agência"
+          }
+        }
+      }
+    },
+    "Area of each room, for spreadsheets": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área de cada divisão, para folhas de cálculo"
+          }
+        }
+      }
+    },
+    "Automatic (%@)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automática (%@)"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar"
+          }
+        }
+      }
+    },
+    "Before you start": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes de começares"
+          }
+        }
+      }
+    },
+    "Building the room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A construir a divisão"
+          }
+        }
+      }
+    },
+    "Camera paused. Hold still to resume.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmara em pausa. Fica parado para continuar."
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Check the 360° photo": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica a foto 360°"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar"
+          }
+        }
+      }
+    },
+    "Contact card in the tour": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartão de contacto na visita"
+          }
+        }
+      }
+    },
+    "Continue as a separate part": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar como parte separada"
+          }
+        }
+      }
+    },
+    "Continue scanning": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar a digitalizar"
+          }
+        }
+      }
+    },
+    "Could not create the export folder. Free some space and try again.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível criar a pasta de exportação. Liberta algum espaço e tenta de novo."
+          }
+        }
+      }
+    },
+    "Could not create the zip file. Free some space and try again.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível criar o ficheiro zip. Liberta algum espaço e tenta de novo."
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar"
+          }
+        }
+      }
+    },
+    "Delete %@": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar %@"
+          }
+        }
+      }
+    },
+    "Delete home": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar casa"
+          }
+        }
+      }
+    },
+    "Delete this home?": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar esta casa?"
+          }
+        }
+      }
+    },
+    "Delete this room?": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar esta divisão?"
+          }
+        }
+      }
+    },
+    "Demo": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstração"
+          }
+        }
+      }
+    },
+    "Demo scan": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitalização de demonstração"
+          }
+        }
+      }
+    },
+    "Demo scan in progress": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitalização de demonstração em curso"
+          }
+        }
+      }
+    },
+    "Don't rush or point at the floor": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não te apresses nem apontes para o chão"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Done with this room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminei esta divisão"
+          }
+        }
+      }
+    },
+    "Doors and windows": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portas e janelas"
+          }
+        }
+      }
+    },
+    "English": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        }
+      }
+    },
+    "Everything stays on this iPhone. No account needed.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo fica neste iPhone. Não precisas de conta."
+          }
+        }
+      }
+    },
+    "Everything stays on this iPhone: no account, no server, no tracking.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo fica neste iPhone: sem conta, sem servidor, sem rastreio."
+          }
+        }
+      }
+    },
+    "Explore the demo home": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar a casa de demonstração"
+          }
+        }
+      }
+    },
+    "Export": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar"
+          }
+        }
+      }
+    },
+    "Export defaults": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predefinições de exportação"
+          }
+        }
+      }
+    },
+    "Exports are kept so you can share them again. Scans and 360° photos are never removed here.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As exportações ficam guardadas para as poderes partilhar de novo. As digitalizações e fotos 360° nunca são apagadas aqui."
+          }
+        }
+      }
+    },
+    "Faces are blurred automatically.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os rostos são desfocados automaticamente."
+          }
+        }
+      }
+    },
+    "Finding where you left off": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À procura de onde ficaste"
+          }
+        }
+      }
+    },
+    "Finish for now": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminar por agora"
+          }
+        }
+      }
+    },
+    "Finish now": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminar agora"
+          }
+        }
+      }
+    },
+    "Floor": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pavimento"
+          }
+        }
+      }
+    },
+    "Floor %lld": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piso %lld"
+          }
+        }
+      }
+    },
+    "Floor plan (DXF)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planta (DXF)"
+          }
+        }
+      }
+    },
+    "Floor plan (PDF)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planta (PDF)"
+          }
+        }
+      }
+    },
+    "Floor plan (SVG)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planta (SVG)"
+          }
+        }
+      }
+    },
+    "Floor plan (image)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planta (imagem)"
+          }
+        }
+      }
+    },
+    "Floors": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pisos"
+          }
+        }
+      }
+    },
+    "For 3D and CAD tools": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para programas 3D e CAD"
+          }
+        }
+      }
+    },
+    "For AutoCAD and architects": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para AutoCAD e arquitetos"
+          }
+        }
+      }
+    },
+    "For WhatsApp and listing sites": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para WhatsApp e portais de anúncios"
+          }
+        }
+      }
+    },
+    "For web 3D viewers and Blender": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para visualizadores 3D na web e Blender"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar"
+          }
+        }
+      }
+    },
+    "Getting ready. Move the iPhone slowly.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A preparar. Move o iPhone devagar."
+          }
+        }
+      }
+    },
+    "Has a 360° photo": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tem foto 360°"
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuda"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casa"
+          }
+        }
+      }
+    },
+    "Its 360° photos are removed too. You can scan it again with Continue scanning.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As fotos 360° também são apagadas. Podes digitalizá-la de novo com Continuar a digitalizar."
+          }
+        }
+      }
+    },
+    "JPEG with 360° metadata, for listing sites": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JPEG com metadados 360°, para portais de anúncios"
+          }
+        }
+      }
+    },
+    "Joining rooms": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A juntar divisões"
+          }
+        }
+      }
+    },
+    "Keep 360°": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar 360°"
+          }
+        }
+      }
+    },
+    "Keep room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar divisão"
+          }
+        }
+      }
+    },
+    "Keep scanning": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar a digitalizar"
+          }
+        }
+      }
+    },
+    "Keep the iPhone up between rooms": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantém o iPhone levantado entre divisões"
+          }
+        }
+      }
+    },
+    "Language of the files": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma dos ficheiros"
+          }
+        }
+      }
+    },
+    "Level": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piso"
+          }
+        }
+      }
+    },
+    "Lights on, blinds open": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luzes acesas, estores abertos"
+          }
+        }
+      }
+    },
+    "Lights on, doors open": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luzes acesas, portas abertas"
+          }
+        }
+      }
+    },
+    "Logo": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logótipo"
+          }
+        }
+      }
+    },
+    "Long scans warm the iPhone. Finish the room and rest a few minutes if asked.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitalizações longas aquecem o iPhone. Termina a divisão e descansa uns minutos se for pedido."
+          }
+        }
+      }
+    },
+    "Look for doubled edges or missing patches. If you see them, take it again and turn more slowly.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procura arestas duplicadas ou zonas em falta. Se as vires, tira de novo e roda mais devagar."
+          }
+        }
+      }
+    },
+    "Making the 360° photo": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A criar a foto 360°"
+          }
+        }
+      }
+    },
+    "Mind the heat": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atenção ao calor"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais"
+          }
+        }
+      }
+    },
+    "More formats": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais formatos"
+          }
+        }
+      }
+    },
+    "Most used": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais usados"
+          }
+        }
+      }
+    },
+    "Move along the walls at arm's length, slowly, with the iPhone upright.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda junto às paredes, à distância de um braço, devagar e com o iPhone na vertical."
+          }
+        }
+      }
+    },
+    "Move closer to the wall": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aproxima-te da parede"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        }
+      }
+    },
+    "New scan": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova digitalização"
+          }
+        }
+      }
+    },
+    "No 360° photos yet": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem fotos 360°"
+          }
+        }
+      }
+    },
+    "No capture frames in this project": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este projeto não tem fotogramas de captura"
+          }
+        }
+      }
+    },
+    "No homes yet": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem casas"
+          }
+        }
+      }
+    },
+    "No rooms yet": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem divisões"
+          }
+        }
+      }
+    },
+    "Not enough free space": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espaço livre insuficiente"
+          }
+        }
+      }
+    },
+    "Nothing was exported. Check the formats above and try again.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nada foi exportado. Verifica os formatos acima e tenta de novo."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Objects": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetos"
+          }
+        }
+      }
+    },
+    "Offline tour": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visita offline"
+          }
+        }
+      }
+    },
+    "Old exports removed": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportações antigas apagadas"
+          }
+        }
+      }
+    },
+    "One HTML file. Opens in any browser, also offline.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um só ficheiro HTML. Abre em qualquer navegador, mesmo sem internet."
+          }
+        }
+      }
+    },
+    "Only available for rooms scanned on this iPhone": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só disponível para divisões digitalizadas neste iPhone"
+          }
+        }
+      }
+    },
+    "Open doors are found as openings and join rooms together.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As portas abertas são detetadas como vãos e ligam as divisões."
+          }
+        }
+      }
+    },
+    "Open every door": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre todas as portas"
+          }
+        }
+      }
+    },
+    "Open the demo home": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir a casa de demonstração"
+          }
+        }
+      }
+    },
+    "Opens on iPhone, iPad and Mac": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre no iPhone, iPad e Mac"
+          }
+        }
+      }
+    },
+    "Opens the home": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre a casa"
+          }
+        }
+      }
+    },
+    "Other": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outro"
+          }
+        }
+      }
+    },
+    "Outdoor area": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área exterior"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefone"
+          }
+        }
+      }
+    },
+    "Photos for 3D reconstruction": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos para reconstrução 3D"
+          }
+        }
+      }
+    },
+    "Photos with camera poses (Nerfstudio)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos com posições da câmara (Nerfstudio)"
+          }
+        }
+      }
+    },
+    "Plan": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planta"
+          }
+        }
+      }
+    },
+    "Point at a part of the home you already scanned": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aponta para uma parte da casa que já digitalizaste"
+          }
+        }
+      }
+    },
+    "Point at walls with more detail": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aponta para paredes com mais detalhe"
+          }
+        }
+      }
+    },
+    "Point it ahead as you walk so it never loses where it is.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aponta-o em frente enquanto andas, para nunca perder a orientação."
+          }
+        }
+      }
+    },
+    "Português": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Português"
+          }
+        }
+      }
+    },
+    "Preview in 3D": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pré-visualizar em 3D"
+          }
+        }
+      }
+    },
+    "Progress": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progresso"
+          }
+        }
+      }
+    },
+    "Projects": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projetos"
+          }
+        }
+      }
+    },
+    "Prototype build": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão protótipo"
+          }
+        }
+      }
+    },
+    "Reference (optional)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referência (opcional)"
+          }
+        }
+      }
+    },
+    "Remove logo": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover logótipo"
+          }
+        }
+      }
+    },
+    "Remove old exports": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar exportações antigas"
+          }
+        }
+      }
+    },
+    "Rename": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudar o nome"
+          }
+        }
+      }
+    },
+    "Rename room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudar o nome da divisão"
+          }
+        }
+      }
+    },
+    "Room %lld": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divisão %lld"
+          }
+        }
+      }
+    },
+    "Room captured": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divisão captada"
+          }
+        }
+      }
+    },
+    "Room name": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome da divisão"
+          }
+        }
+      }
+    },
+    "Room saved": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divisão guardada"
+          }
+        }
+      }
+    },
+    "Room table (CSV)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tabela de divisões (CSV)"
+          }
+        }
+      }
+    },
+    "RoomPlan needs to see the walls. Dark rooms give missing walls.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RoomPlan precisa de ver as paredes. Divisões escuras ficam com paredes em falta."
+          }
+        }
+      }
+    },
+    "RoomPlan output, for developers": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados do RoomPlan, para programadores"
+          }
+        }
+      }
+    },
+    "Rooms": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divisões"
+          }
+        }
+      }
+    },
+    "Rooms could not be joined into one model. Plans and tours still work; the USDZ uses our own model.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível juntar as divisões num só modelo. As plantas e as visitas funcionam na mesma; o USDZ usa o nosso próprio modelo."
+          }
+        }
+      }
+    },
+    "Rooms placed side by side": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Divisões colocadas lado a lado"
+          }
+        }
+      }
+    },
+    "Rotate the iPhone around itself, not around you. Exposure is locked so the photo stays even.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roda o iPhone sobre si próprio, não à tua volta. A exposição fica bloqueada para a foto ficar uniforme."
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
+    "Save to Files": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar em Ficheiros"
+          }
+        }
+      }
+    },
+    "Saved as %@": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardada como %@"
+          }
+        }
+      }
+    },
+    "Scan a home in minutes": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitaliza uma casa em minutos"
+          }
+        }
+      }
+    },
+    "Scan again": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitalizar de novo"
+          }
+        }
+      }
+    },
+    "Scan data (JSON)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados da digitalização (JSON)"
+          }
+        }
+      }
+    },
+    "Scan the next room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitalizar a divisão seguinte"
+          }
+        }
+      }
+    },
+    "Scanned in separate parts": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digitalizada em partes separadas"
+          }
+        }
+      }
+    },
+    "Scanning needs an iPhone Pro with LiDAR. You can still open the demo home.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A digitalização precisa de um iPhone Pro com LiDAR. Podes abrir na mesma a casa de demonstração."
+          }
+        }
+      }
+    },
+    "Scanning tips": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dicas de digitalização"
+          }
+        }
+      }
+    },
+    "Scans, 360° photos and exports on this iPhone are removed. Files you already shared are not affected.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As digitalizações, fotos 360° e exportações neste iPhone são apagadas. Os ficheiros que já partilhaste não são afetados."
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definições"
+          }
+        }
+      }
+    },
+    "Share": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilhar"
+          }
+        }
+      }
+    },
+    "Share a floor plan with m², a 3D model and a tour that opens offline.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilha uma planta com m², um modelo 3D e uma visita que abre sem internet."
+          }
+        }
+      }
+    },
+    "Show the address": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar a morada"
+          }
+        }
+      }
+    },
+    "Shown in the tours you share, with buttons to call or message you on WhatsApp.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparece nas visitas que partilhas, com botões para te ligarem ou enviarem mensagem por WhatsApp."
+          }
+        }
+      }
+    },
+    "Slow down a little": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais devagar"
+          }
+        }
+      }
+    },
+    "Some rooms were scanned after the iPhone lost track. Check that walls line up in the plan.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algumas divisões foram digitalizadas depois de o iPhone perder a orientação. Confirma que as paredes estão alinhadas na planta."
+          }
+        }
+      }
+    },
+    "Something went wrong": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo correu mal"
+          }
+        }
+      }
+    },
+    "Stand in a room you already scanned and slowly point the iPhone at its walls and furniture.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fica numa divisão que já digitalizaste e aponta o iPhone devagar para as paredes e os móveis."
+          }
+        }
+      }
+    },
+    "Stand still and point at the first dot": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fica parado e aponta para o primeiro ponto"
+          }
+        }
+      }
+    },
+    "Stand where a buyer would. Turn the iPhone around itself, not around you.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fica onde um comprador ficaria. Roda o iPhone sobre si próprio, não à tua volta."
+          }
+        }
+      }
+    },
+    "Start a new scan, or open the demo home to see what you will get.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começa uma nova digitalização ou abre a casa de demonstração para veres o resultado."
+          }
+        }
+      }
+    },
+    "Start scanning": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar a digitalizar"
+          }
+        }
+      }
+    },
+    "Step back from the wall": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afasta-te da parede"
+          }
+        }
+      }
+    },
+    "Step back to where you started": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volta ao sítio onde começaste"
+          }
+        }
+      }
+    },
+    "Still not found. You can scan the next rooms as a separate part of the home. Its plan is placed next to the others.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não encontrámos. Podes digitalizar as próximas divisões como uma parte separada da casa. A planta fica ao lado das outras."
+          }
+        }
+      }
+    },
+    "Stop and keep saved rooms": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parar e manter as divisões guardadas"
+          }
+        }
+      }
+    },
+    "Stop scanning?": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parar a digitalização?"
+          }
+        }
+      }
+    },
+    "Storage": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Armazenamento"
+          }
+        }
+      }
+    },
+    "Suite": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suite"
+          }
+        }
+      }
+    },
+    "Take again": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tirar de novo"
+          }
+        }
+      }
+    },
+    "Tap Continue scanning to scan the first room.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca em Continuar a digitalizar para digitalizar a primeira divisão."
+          }
+        }
+      }
+    },
+    "That room could not be processed. Scan it again, a little slower.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível processar esta divisão. Digitaliza-a outra vez, um pouco mais devagar."
+          }
+        }
+      }
+    },
+    "The camera is not ready. Go back and try again.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A câmara ainda não está pronta. Volta atrás e tenta de novo."
+          }
+        }
+      }
+    },
+    "The demo panorama is missing.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta o panorama de demonstração."
+          }
+        }
+      }
+    },
+    "The panorama could not be made. Try again in better light.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível criar o panorama. Tenta de novo com mais luz."
+          }
+        }
+      }
+    },
+    "The photo could not be saved. Take it again.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível guardar a foto. Tira-a de novo."
+          }
+        }
+      }
+    },
+    "The room you are scanning now is not saved. Rooms you already kept stay in the project.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A divisão que estás a digitalizar ainda não foi guardada. As divisões que já guardaste ficam no projeto."
+          }
+        }
+      }
+    },
+    "The tour viewer is missing from this build. Reinstall the app.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta o visualizador da visita nesta versão. Reinstala a app."
+          }
+        }
+      }
+    },
+    "There is nothing to export in this format yet.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há nada para exportar neste formato."
+          }
+        }
+      }
+    },
+    "This iPhone could not write a USDZ file. Export GLB or OBJ instead.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este iPhone não conseguiu criar o ficheiro USDZ. Exporta em GLB ou OBJ."
+          }
+        }
+      }
+    },
+    "This project has no rooms yet. Scan a room to start.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este projeto ainda não tem divisões. Digitaliza uma divisão para começar."
+          }
+        }
+      }
+    },
+    "To check": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A verificar"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tentar de novo"
+          }
+        }
+      }
+    },
+    "Turn off for listings that hide it": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desliga para anúncios que a escondem"
+          }
+        }
+      }
+    },
+    "Turn on more lights": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acende mais luzes"
+          }
+        }
+      }
+    },
+    "Turn slowly to the next dot": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roda devagar até ao ponto seguinte"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipologia"
+          }
+        }
+      }
+    },
+    "Usable area": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área útil"
+          }
+        }
+      }
+    },
+    "Used by Home Scan": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usado pelo Home Scan"
+          }
+        }
+      }
+    },
+    "Vector plan you can edit": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planta vetorial editável"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão"
+          }
+        }
+      }
+    },
+    "Walk each room with your iPhone. Walls, doors and windows appear as you go.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percorre cada divisão com o iPhone. As paredes, portas e janelas aparecem à medida que avanças."
+          }
+        }
+      }
+    },
+    "Walk the edges": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percorre os limites"
+          }
+        }
+      }
+    },
+    "Walk the edges of the room": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percorre os limites da divisão"
+          }
+        }
+      }
+    },
+    "Walk to the next room with the iPhone pointing ahead so it keeps track of where you are.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai para a divisão seguinte com o iPhone apontado em frente, para não perder a noção de onde estás."
+          }
+        }
+      }
+    },
+    "Walls": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paredes"
+          }
+        }
+      }
+    },
+    "We suggest a level from the room's height. Change it if it is wrong.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sugerimos um piso pela altura da divisão. Muda-o se estiver errado."
+          }
+        }
+      }
+    },
+    "WhatsApp (if different)": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WhatsApp (se for diferente)"
+          }
+        }
+      }
+    },
+    "You can scan another floor later.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podes digitalizar outro piso mais tarde."
+          }
+        }
+      }
+    },
+    "Your contact card": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O teu cartão de contacto"
+          }
+        }
+      }
+    },
+    "iPhone is getting warm. Finish this room soon.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iPhone está a aquecer. Termina esta divisão em breve."
+          }
+        }
+      }
+    },
+    "iPhone is too warm. Finish this room and let it cool.": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iPhone está demasiado quente. Termina esta divisão e deixa-o arrefecer."
+          }
+        }
+      }
+    },
+    "≈ %@": {
+      "localizations": {
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

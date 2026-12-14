@@ -1,0 +1,57 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Scan"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Scan"
+          }
+        }
+      },
+      "shouldTranslate": true
+    },
+    "CFBundleName": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Scan"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Scan"
+          }
+        }
+      },
+      "shouldTranslate": true
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Scan uses the camera and LiDAR to measure rooms and take 360° photos. Nothing leaves your iPhone unless you share it."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Home Scan usa a câmara e o LiDAR para medir divisões e tirar fotos 360°. Nada sai do teu iPhone a não ser que o partilhes."
+          }
+        }
+      },
+      "shouldTranslate": true
+    }
+  },
+  "version": "1.0"
+}

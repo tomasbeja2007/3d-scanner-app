@@ -1,0 +1,14 @@
+{
+ "CFBundleDisplayName": {
+  "en": "Home Scan",
+  "pt": "Home Scan"
+ },
+ "CFBundleName": {
+  "en": "Home Scan",
+  "pt": "Home Scan"
+ },
+ "NSCameraUsageDescription": {
+  "en": "Home Scan uses the camera and LiDAR to measure rooms and take 360° photos. Nothing leaves your iPhone unless you share it.",
+  "pt": "O Home Scan usa a câmara e o LiDAR para medir divisões e tirar fotos 360°. Nada sai do teu iPhone a não ser que o partilhes."
+ }
+}

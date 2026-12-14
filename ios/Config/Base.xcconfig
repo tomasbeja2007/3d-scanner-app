@@ -1,0 +1,7 @@
+// The only place to set signing. Change these two lines, then `xcodegen generate`.
+DEVELOPMENT_TEAM = ABCDE12345
+BUNDLE_PREFIX = com.example
+
+PRODUCT_BUNDLE_IDENTIFIER = $(BUNDLE_PREFIX).homescan
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1

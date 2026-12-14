@@ -16,17 +16,17 @@
 - [ ] HTML prototypes of every key screen (EN + pt-PT), screenshots, 3 critique rounds (1 by design-critic subagent)
 
 ## M2 Fixture and Core
-- [ ] tools/gen-fixture.mjs → shared/fixtures/demo-t2 (geometry, tour-data, 4 panos, calibration pano, demo.usdz)
-- [ ] shared/tour-data.schema.json
-- [ ] Core: Math, Model, TourData, PolygonMath, WallSegmenter, FloorClustering, Tipologia/AreaSummary
-- [ ] Core: HouseMeshBuilder, writers (GLB, OBJ/MTL, FloorPlanLayout, SVG, DXF, CSV, Nerfstudio)
-- [ ] Core: panoramas (CaptureTargetPlanner, EquirectProjection, EquirectStitcher, CoverageAnalyzer), GPano XMP
-- [ ] Core: KeyframeSelector, ExportPlanner
-- [ ] homescan-core-cli
-- [ ] Swift Testing suite incl. all 7.2 edge cases
+- [x] tools/gen-fixture.mjs → shared/fixtures/demo-t2 (geometry, tour-data, 4 panos, calibration pano, demo.usdz)
+- [x] shared/tour-data.schema.json
+- [x] Core: Math, Model, TourData, PolygonMath, WallSegmenter, FloorClustering, Tipologia/AreaSummary
+- [x] Core: HouseMeshBuilder, writers (GLB, OBJ/MTL, FloorPlanLayout, SVG, DXF, CSV, Nerfstudio)
+- [x] Core: panoramas (CaptureTargetPlanner, EquirectProjection, EquirectStitcher, CoverageAnalyzer), GPano XMP
+- [x] Core: KeyframeSelector, ExportPlanner
+- [x] homescan-core-cli
+- [x] Swift Testing suite incl. all 7.2 edge cases
 
-## M3 Export formats validated
-- [ ] tools/validate-exports.sh: gltf-validator 0 errors, trimesh OBJ/GLB bounds, ezdxf audit, resvg SVG, CSV locales, Nerfstudio golden, exiftool GPano
+## M3 Export formats validated (43 Core tests pass; validate-exports.sh PASS)
+- [x] tools/validate-exports.sh: gltf-validator 0 errors, trimesh OBJ/GLB bounds, ezdxf audit, resvg SVG, CSV locales, Nerfstudio golden, exiftool GPano
 
 ## M4 Offline viewer
 - [ ] Dollhouse

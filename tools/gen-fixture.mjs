@@ -295,7 +295,9 @@ try {
   console.warn('! homescan-core-cli unavailable; tour-data.json not regenerated (needs a Swift toolchain).');
 }
 try {
-  execFileSync('python3', [join(root, 'tools/gen-usdz.py'), join(outDir, 'geometry.json'), join(outDir, 'demo.usdz')], { stdio: 'inherit' });
+  const tmp = join(root, 'tmp-out/fixture-usdz');
+  execFileSync(swift, ['run', '-q', 'homescan-core-cli', 'all', join(outDir, 'geometry.json'), tmp], { cwd: core, stdio: 'ignore' });
+  execFileSync('python3', [join(root, 'tools/gen-usdz.py'), join(tmp, 'house.glb'), join(outDir, 'demo.usdz')], { stdio: 'inherit' });
 } catch {
   console.warn('! usd-core unavailable; demo.usdz not generated. The demo USDZ row shows "Not available in demo".');
 }

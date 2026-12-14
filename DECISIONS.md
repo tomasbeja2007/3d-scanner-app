@@ -12,3 +12,19 @@ One line each: the call, and why.
 - Icon appearances: "Any" = graphite (#1A1F26→#0A0C0F), "Dark" = lighter graphite variant kept dark (brand is dark-only), "Tinted" = white lines on black. — iOS tints the tinted variant from luminance.
 - HTML screen prototypes are built right before M6 (after Core and viewer), not inside M1. — they are the spec for SwiftUI; building them next to the screens keeps them in context. Logged so the milestone order is honest.
 - `text.tertiary` is never used on `bg.elevated` (4.1:1). Added `plan.muted` and `plan.fill` tokens for exported plans; both pass AA on paper.
+
+## Fixture and Core
+- Fixture authored in plan coordinates (x right, y north) and converted with `z = −y`; each shared partition wall is owned by exactly one room. — mirrors RoomPlan's merged structure (no duplicate walls).
+- `tour-data.json` of the fixture is produced by `homescan-core-cli tourdata` (called from gen-fixture.mjs), not re-implemented in JS. — Core is the single source of truth for derived data (areas, labels); a test fails if the fixture is stale.
+- Fixture panoramas are rendered by a small JS raycaster at 4096×2048 (JPEG q85, via `jpeg-js`). Eye height 1.55 m.
+- Opening `offset` = distance from wall start to the opening **centre**. — matches RoomPlan's opening transform (centre-based).
+- Room labels: pole of inaccessibility, then a 10 cm grid search for the nearest spot that fits inside the room and clears other labels and door swings. — the Hall label used to collide with the entrance door arc.
+- Floor plan page: A4, orientation from the drawing's aspect, largest standard scale (1:20 … 1:500) that fits; scale bar + north arrow + title block. — reads like an architect's plan.
+- DXF R12 text is Windows-1252 with `$DWGCODEPAGE ANSI_1252`; R12 has no units header, so the TITLE layer says "Unidades: metros / Units: metres". — R12 is the most compatible flavour and Portuguese needs á/ã/ç/².
+- Multi-piso plans: PNG/SVG one file per piso; PDF one page per piso; DXF pisos side by side with a 3 m gap. — keeps each output single-purpose.
+- CSV: UTF-8 with BOM and CRLF. — Excel on Windows/Mac detects UTF-8 only with the BOM.
+- GPano XMP is injected **byte-wise in Core** (`GPanoXMP.inject`, APP1 after APP0/Exif) instead of via `CGImageMetadata`. — testable on Linux with exiftool; removes the least certain iOS API from the path. The iOS side only encodes a plain JPEG.
+- Stitcher: TaskGroup over 16 row bands, each task returns its own slice (no shared mutable state). Full 4096×2048 from 23 frames takes 0.63 s on 4 Linux cores (release). Gains: Brown–Lowe least squares with a pull toward 1, clamped 0.8–1.25.
+- Target planner: portrait capture, so horizontal FOV comes from the sensor's short side; ring 0 has 10–11 targets and ±50° rings 7 each with ≥ 25 % overlap (22–23 total + zenith) on 13 Pro … 17 Pro intrinsics. — spec says "about 12 / 8 / 8"; the computed counts keep the overlap guarantee with fewer captures.
+- `demo.usdz` is built with usd-core from the Core GLB (`tools/gen-usdz.py`); UsdValidation reports 0 errors. On device the app always uses RoomPlan's own USDZ export (never hand-written USDZ); the demo/mock path ships this fixture file.
+- usd-core 26.11 has no `ComplianceChecker`; validation uses the `UsdValidation` framework instead.

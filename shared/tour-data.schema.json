@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homescan.app/schema/tour-data.schema.json",
+  "title": "Home Scan TourData",
+  "description": "What the offline viewer consumes. Produced by HomeScanCore TourDataBuilder; world coordinates per COORDINATES.md (plan points are world [x, z]).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "generator", "lang", "showAddress", "project", "floors", "rooms", "spots", "bounds"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "generator": { "type": "string" },
+    "lang": { "enum": ["pt", "en"] },
+    "showAddress": { "type": "boolean" },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "tipologia", "areaInterior", "areaExterior", "roomCount", "spotCount", "floorCount"],
+      "properties": {
+        "title": { "type": "string" },
+        "reference": { "type": "string" },
+        "address": { "type": "string" },
+        "tipologia": { "type": "string" },
+        "areaInterior": { "type": "number", "minimum": 0 },
+        "areaExterior": { "type": "number", "minimum": 0 },
+        "roomCount": { "type": "integer", "minimum": 0 },
+        "spotCount": { "type": "integer", "minimum": 0 },
+        "floorCount": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "agency": { "type": "string" },
+        "phone": { "type": "string" },
+        "whatsapp": { "type": "string", "pattern": "^[0-9]{6,15}$" },
+        "logo": { "type": "string", "pattern": "^data:image/" }
+      }
+    },
+    "floors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["index", "elevation", "area"],
+        "properties": { "index": { "type": "integer" }, "elevation": { "type": "number" }, "area": { "type": "number" } }
+      }
+    },
+    "rooms": { "type": "array", "items": { "$ref": "#/$defs/room" } },
+    "spots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "roomId", "position", "pano", "coverage"],
+        "properties": {
+          "id": { "type": "string" },
+          "roomId": { "type": "string" },
+          "position": { "$ref": "#/$defs/vec3" },
+          "pano": { "type": "string", "description": "Relative path (dev, in-app) or data:image/jpeg URL (exported HTML)." },
+          "coverage": { "type": "array", "items": { "type": "number", "minimum": -90, "maximum": 90 }, "minItems": 2, "maxItems": 2 }
+        }
+      }
+    },
+    "bounds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max"],
+      "properties": { "min": { "$ref": "#/$defs/vec3" }, "max": { "$ref": "#/$defs/vec3" } }
+    }
+  },
+  "$defs": {
+    "vec2": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2, "description": "World [x, z]" },
+    "vec3": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3, "description": "World [x, y, z]" },
+    "room": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "kind", "floorIndex", "material", "area", "exterior", "floorY", "floor", "label", "walls", "openings", "objects"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "kind": { "enum": ["livingRoom", "diningRoom", "kitchen", "bedroom", "bathroom", "hall", "corridor", "balcony", "storage", "office", "laundry", "other"] },
+        "floorIndex": { "type": "integer" },
+        "material": { "enum": ["wood", "laminate", "tile", "microcement", "carpet", "other"] },
+        "area": { "type": "number", "minimum": 0 },
+        "exterior": { "type": "boolean" },
+        "floorY": { "type": "number" },
+        "floor": { "type": "array", "items": { "$ref": "#/$defs/vec2" } },
+        "label": { "$ref": "#/$defs/vec2" },
+        "walls": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "start", "end", "baseY", "height", "thickness"],
+            "properties": {
+              "id": { "type": "string" },
+              "start": { "$ref": "#/$defs/vec2" },
+              "end": { "$ref": "#/$defs/vec2" },
+              "baseY": { "type": "number" },
+              "height": { "type": "number" },
+              "thickness": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "openings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "wallId", "kind", "offset", "width", "sill", "height"],
+            "properties": {
+              "id": { "type": "string" },
+              "wallId": { "type": "string" },
+              "kind": { "enum": ["door", "window", "opening"] },
+              "offset": { "type": "number", "description": "Distance from wall start to the opening centre (m)" },
+              "width": { "type": "number" },
+              "sill": { "type": "number" },
+              "height": { "type": "number" }
+            }
+          }
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["category", "center", "size", "yaw"],
+            "properties": {
+              "category": { "type": "string" },
+              "center": { "$ref": "#/$defs/vec3" },
+              "size": { "$ref": "#/$defs/vec3" },
+              "yaw": { "type": "number" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
